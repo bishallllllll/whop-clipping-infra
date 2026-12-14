@@ -16,7 +16,7 @@ Companion repo: `whop-clipping-factory` (the autonomous VM worker piece).
   `campaigns.md` registry, `channel-campaign-map.md`.
 - `channel-campaign-map.json`, `upload-caps.json`, `requirements-rules.json`,
   `batch-state-template.json` — operational config (channel/campaign routing,
-  caps). Contains channel IDs and the owner's own account emails as routing
+  caps). Contains channel IDs as routing config; account emails scrubbed to placeholders, no credentials.
   config; no credentials.
 - `dashboard/` — dashboard snapshot builder/checker code (`check.py`,
   `verify_push_diff.py`, …). Data payloads/snapshots excluded.
