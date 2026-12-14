@@ -1,0 +1,11 @@
+# Secrets — never commit
+yt-oauth.json
+.env
+*.json.key
+# Runtime
+venv/
+__pycache__/
+*.pyc
+work/
+*.log
+.DS_Store

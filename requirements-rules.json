@@ -1,0 +1,126 @@
+{
+  "campaigns": {
+    "2-bears-1-cave": {
+      "checks": {
+        "description_contains_all": [
+          "#2BearsWeekly"
+        ],
+        "title_or_description_contains_any": [
+          "Ep. 344",
+          "Ep 344",
+          "Episode 344"
+        ]
+      },
+      "name_patterns": [
+        "2bears"
+      ]
+    },
+    "antoine-sallis": {
+      "checks": {
+        "description_contains_all": [
+          "@antoinesallis",
+          "#AntoineSallis"
+        ],
+        "no_emoji": true
+      },
+      "name_patterns": [
+        "antoinesallis",
+        "^antoine$"
+      ]
+    },
+    "bobby-chandler-x-oceans": {
+      "checks": {
+        "description_contains_all": [
+          "@watchoceans",
+          "oceans.com"
+        ]
+      },
+      "name_patterns": [
+        "bobbychandler"
+      ]
+    },
+    "clash-x-hoh": {
+      "checks": {
+        "description_contains_all": [
+          "@Clash"
+        ]
+      },
+      "name_patterns": [
+        "clash"
+      ],
+      "rule_source": "campaigns.md brief: tag correct account per platform (@Clash on YouTube). Calibrated 2026-10-23: the earlier House of Highlights full-string rule was the sprint description pattern, stricter than the brief; the 12 flagged clips all carry @Clash and are compliant."
+    },
+    "jacob-nachinson": {
+      "checks": {
+        "min_duration_s": 10
+      },
+      "name_patterns": [
+        "jacobnach"
+      ]
+    },
+    "juvon": {
+      "checks": {
+        "description_contains_any": [
+          "CantFindJuvon"
+        ]
+      },
+      "name_patterns": [
+        "juvon"
+      ],
+      "soft": [
+        "description_contains_any"
+      ],
+      "retired": "2026-10-27: campaign closed, all submissions rejected on refund"
+    },
+    "kyle-kirshner": {
+      "checks": {
+        "description_contains_all": [
+          "Check out Kyle's 1:1 Coaching Program"
+        ]
+      },
+      "name_patterns": [
+        "kylekirshner"
+      ]
+    }
+  },
+  "channel_about_hints": {
+    "mindbloom": "oceans.com",
+    "seedthoughts": "oceans.com",
+    "seersays": "oceans.com",
+    "trendsnip": "3pDAyRLPO58"
+  },
+  "manual_items": [
+    {
+      "id": "juvon-motivewave-bio",
+      "item": "RETIRED 2026-10-27: Juvon campaign closed (all 27 submissions rejected on refund); MotiveWave rebranded to Blind Box Hunt and the Juvon bio link was removed by design. No longer applicable.",
+      "since": "2026-10-23",
+      "status": "retired"
+    },
+    {
+      "id": "vest-markets-ig-bio",
+      "item": "Vest Markets: assign ONE Instagram account and put https://next.vestmarkets.com/r/prg in its bio (account choice pending Bishal)",
+      "since": "2026-10-23",
+      "status": "open"
+    },
+    {
+      "id": "oceans-bio-links",
+      "item": "Oceans.com bio link on SeedThoughts, SeerSays, MindBloom (Studio Links)",
+      "last_verified": "2026-10-21",
+      "status": "verified"
+    },
+    {
+      "id": "2bears-trendsnip-bio",
+      "item": "TrendSnip bio carries the 2 Bears Ep. 344 episode link (youtu.be/3pDAyRLPO58)",
+      "last_verified": "2026-10-21",
+      "status": "verified"
+    },
+    {
+      "id": "dailypastures-toggles",
+      "item": "Daily Pastures: per-post pre-approval + paid-partnership/AI toggles are Studio-only (API cannot set them)",
+      "since": "2026-10-20",
+      "status": "standing"
+    }
+  ],
+  "note": "Machine-readable distillation of campaign-requirements-checklist.md for requirements_check.py. Only rules verifiable from YouTube video metadata live here; Studio-only / off-platform items live in manual_items. name_patterns are regexes matched against the normalized campaign name (lowercase, non-alnum stripped). HARD checks produce violations; checks listed in 'soft' produce warnings.",
+  "version": 1
+}

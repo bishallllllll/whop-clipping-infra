@@ -1,0 +1,110 @@
+{
+  "_note": "Per-channel YouTube upload guards enforced by yt_upload.py (single upload choke point). daily_max counts calendar-day (IST) uploads; rolling 24h cap of the same size also enforced. Workers cannot bypass without --ignore-guard. Spacing removed 2026-10-27 (min_spacing_min=0 for clipping channels); pace is now set by submits, not clock.",
+  "cliparena": {
+    "daily_max": 3,
+    "min_spacing_min": 120,
+    "note": "2026-10-28 Bishal order (corrected from 180 to 120 min same day): 3/day per channel AND 2-hour gap between clips on the same channel \u2014 the gap covers the whole upload+submit pair per clip (upload -> verified Pending), then 2h before the next clip on that channel. Guard-enforced via min_spacing_min. Different channels unaffected."
+  },
+  "cliphustle": {
+    "daily_max": 3,
+    "min_spacing_min": 120,
+    "note": "2026-10-28 Bishal order (corrected from 180 to 120 min same day): 3/day per channel AND 2-hour gap between clips on the same channel \u2014 the gap covers the whole upload+submit pair per clip (upload -> verified Pending), then 2h before the next clip on that channel. Guard-enforced via min_spacing_min. Different channels unaffected."
+  },
+  "default": {
+    "daily_max": 3,
+    "min_spacing_min": 0
+  },
+  "dread": {
+    "daily_max": 6,
+    "min_spacing_min": 45
+  },
+  "empires-fall": {
+    "daily_max": 2,
+    "min_spacing_min": 60,
+    "note": "long-form, slow cadence"
+  },
+  "founder-codex": {
+    "daily_max": 3,
+    "min_spacing_min": 120,
+    "note": "2026-10-28 Bishal order (corrected from 180 to 120 min same day): 3/day per channel AND 2-hour gap between clips on the same channel \u2014 the gap covers the whole upload+submit pair per clip (upload -> verified Pending), then 2h before the next clip on that channel. Guard-enforced via min_spacing_min. Different channels unaffected."
+  },
+  "glitch": {
+    "daily_max": 6,
+    "min_spacing_min": 45
+  },
+  "money-mechanics": {
+    "daily_max": 6,
+    "min_spacing_min": 45
+  },
+  "_standing_order": "Bishal 2026-10-27 21:39 IST correction: 3 videos/day for ALL clipping channels, new and old, niche-locked. Supersedes 6/day (2026-10-23), TrendSnip 9/day, Fortnite 4/day, MindBloom 0/paused. EYK non-Whop channels (dread, glitch, money-mechanics, empires-fall) unchanged \u2014 they are not clipping channels.",
+  "mindbloom": {
+    "daily_max": 3,
+    "min_spacing_min": 120,
+    "note": "2026-10-28 Bishal order (corrected from 180 to 120 min same day): 3/day per channel AND 2-hour gap between clips on the same channel \u2014 the gap covers the whole upload+submit pair per clip (upload -> verified Pending), then 2h before the next clip on that channel. Guard-enforced via min_spacing_min. Different channels unaffected."
+  },
+  "trendsnip": {
+    "daily_max": 3,
+    "min_spacing_min": 120,
+    "note": "2026-10-28 Bishal order (corrected from 180 to 120 min same day): 3/day per channel AND 2-hour gap between clips on the same channel \u2014 the gap covers the whole upload+submit pair per clip (upload -> verified Pending), then 2h before the next clip on that channel. Guard-enforced via min_spacing_min. Different channels unaffected."
+  },
+  "fortnite-money-roll-clips": {
+    "daily_max": 3,
+    "min_spacing_min": 120,
+    "note": "2026-10-28 Bishal order (corrected from 180 to 120 min same day): 3/day per channel AND 2-hour gap between clips on the same channel \u2014 the gap covers the whole upload+submit pair per clip (upload -> verified Pending), then 2h before the next clip on that channel. Guard-enforced via min_spacing_min. Different channels unaffected."
+  },
+  "clipcrave": {
+    "daily_max": 3,
+    "min_spacing_min": 120,
+    "note": "2026-10-28 Bishal order (corrected from 180 to 120 min same day): 3/day per channel AND 2-hour gap between clips on the same channel \u2014 the gap covers the whole upload+submit pair per clip (upload -> verified Pending), then 2h before the next clip on that channel. Guard-enforced via min_spacing_min. Different channels unaffected."
+  },
+  "ledgerlens": {
+    "daily_max": 3,
+    "min_spacing_min": 120,
+    "note": "2026-10-28 Bishal order (corrected from 180 to 120 min same day): 3/day per channel AND 2-hour gap between clips on the same channel \u2014 the gap covers the whole upload+submit pair per clip (upload -> verified Pending), then 2h before the next clip on that channel. Guard-enforced via min_spacing_min. Different channels unaffected."
+  },
+  "lootlocker": {
+    "daily_max": 3,
+    "min_spacing_min": 120,
+    "note": "2026-10-28 Bishal order (corrected from 180 to 120 min same day): 3/day per channel AND 2-hour gap between clips on the same channel \u2014 the gap covers the whole upload+submit pair per clip (upload -> verified Pending), then 2h before the next clip on that channel. Guard-enforced via min_spacing_min. Different channels unaffected."
+  },
+  "pixelplays": {
+    "daily_max": 3,
+    "min_spacing_min": 120,
+    "note": "2026-10-28 Bishal order (corrected from 180 to 120 min same day): 3/day per channel AND 2-hour gap between clips on the same channel \u2014 the gap covers the whole upload+submit pair per clip (upload -> verified Pending), then 2h before the next clip on that channel. Guard-enforced via min_spacing_min. Different channels unaffected."
+  },
+  "repcircuit": {
+    "daily_max": 3,
+    "min_spacing_min": 120,
+    "note": "2026-10-28 Bishal order (corrected from 180 to 120 min same day): 3/day per channel AND 2-hour gap between clips on the same channel \u2014 the gap covers the whole upload+submit pair per clip (upload -> verified Pending), then 2h before the next clip on that channel. Guard-enforced via min_spacing_min. Different channels unaffected."
+  },
+  "seedthoughts": {
+    "daily_max": 3,
+    "min_spacing_min": 120,
+    "note": "2026-10-28 Bishal order (corrected from 180 to 120 min same day): 3/day per channel AND 2-hour gap between clips on the same channel \u2014 the gap covers the whole upload+submit pair per clip (upload -> verified Pending), then 2h before the next clip on that channel. Guard-enforced via min_spacing_min. Different channels unaffected."
+  },
+  "seersays": {
+    "daily_max": 3,
+    "min_spacing_min": 120,
+    "note": "2026-10-28 Bishal order (corrected from 180 to 120 min same day): 3/day per channel AND 2-hour gap between clips on the same channel \u2014 the gap covers the whole upload+submit pair per clip (upload -> verified Pending), then 2h before the next clip on that channel. Guard-enforced via min_spacing_min. Different channels unaffected."
+  },
+  "motivewave": {
+    "daily_max": 3,
+    "min_spacing_min": 120,
+    "note": "2026-10-28 Bishal order (corrected from 180 to 120 min same day): 3/day per channel AND 2-hour gap between clips on the same channel \u2014 the gap covers the whole upload+submit pair per clip (upload -> verified Pending), then 2h before the next clip on that channel. Guard-enforced via min_spacing_min. Different channels unaffected."
+  },
+  "ripvault": {
+    "daily_max": 3,
+    "min_spacing_min": 120,
+    "note": "2026-10-28 Bishal order (corrected from 180 to 120 min same day): 3/day per channel AND 2-hour gap between clips on the same channel \u2014 the gap covers the whole upload+submit pair per clip (upload -> verified Pending), then 2h before the next clip on that channel. Guard-enforced via min_spacing_min. Different channels unaffected."
+  },
+  "icetingle": {
+    "daily_max": 2,
+    "min_spacing_min": 120,
+    "note": "2026-10-31 Bishal order: IceTingle ASMR 2 uploads per day, 120 min spacing guard (restored from 1/day)"
+  },
+  "kaninesets": {
+    "daily_max": 3,
+    "min_spacing_min": 120,
+    "note": "2026-11-02 Kanine dedicated channel creation (Kanine Sets @KanineSets). 3/day + 120-min cap spacing per standing order; ship spacing 125-min governs at upload. Uploads BLOCKED until yt_upload.py OAuth grant + icon + Warm-Up complete."
+  }
+}

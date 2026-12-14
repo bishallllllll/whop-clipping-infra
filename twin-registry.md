@@ -1,0 +1,11 @@
+# Twin Registry — do NOT delete or private any entry here without Bishal's explicit word
+# 2026-10-28 Retention-First: transcript twin gate (transcript_twin_gate.py, >65% block) is code-enforced for all future uploads.
+
+## Kyle twin — ACTIVE, do not touch
+- Original (still Pending): 1wkM9hVAPyA — Kyle, Founder Codex, 2026-10-23, word-for-word speech "50-60% of returns are not even broken, they are just lying, warehouse worker checks returns"
+- Twin (still Pending, unwithdrawable on Whop): 1xT4xgNUVnc — Kyle, shipped 2026-10-27 06:31, submitted 06:35, despite DROPPED.md at 06:10 IST already resolving clip-06 as a proven twin (transcript match to the Oct-22 .ass). moment_check returned CLEAR because titles differ.
+- Action: DO NOT delete or private 1xT4xgNUVnc while 1wkM9hVAPyA is Pending. Log only. Brand-rejection risk stands until the next status sweep.
+
+## Guard mysteries — RESOLVED 2026-10-28 (read-only oEmbed/title check, no action taken)
+- GK11MQWnIRs — ClipArena, "An Entire House That Ships on a Trailer", 29s, published 2026-10-21 09:28 UTC, guard 2026-10-21 14:58 IST (api-backfill), 0 views / 0 likes in Oct 23 baseline and Oct 25 seed pull. No ledger entry, no outbox trigger. Ledger note (line 499) explains it: it EXPIRED unsubmitted on Oct 21, alongside 8PhK2Yq5yak, before a third Boxabl attempt was submitted in person. Conclusion: expired, never submitted, window long dead. Do NOT submit this URL. Fresh re-post only would work, and ClipArena Boxabl is now LOCKED OUT (Sports/Cards only, 2026-10-28), so no re-post for ClipArena.
+- Jp1CVC_gEK4 — MotiveWave, Juvon, 44s, published 2026-10-24 09:06 UTC, guard 2026-10-24 14:36 IST. oEmbed now returns Forbidden (not public). Trigger sits in submit-outbox/bad-title/ with shell-mangled title "He Went From /bin/bash to 00K a Month in 30 Days" — the intended title was "He Went From $0 to $100K a Month in 30 Days". It was NEVER submitted under this ID; a clean re-upload replaced it and was submitted Pending Oct 24, and that replacement is now Rejected with all other Juvon submissions after Juvon closed Oct 27. Conclusion: superseded and dead. Do NOT submit, do NOT re-post (Juvon closed, Juvon production assets purged to archive-juvon-purged-20261028 on 2026-10-28).

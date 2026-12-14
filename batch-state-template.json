@@ -1,0 +1,13 @@
+{
+  "batch": "<channel>/batch-<date>-<campaign>",
+  "updated_ist": "<YYYY-MM-DD HH:MM>",
+  "states": ["CUTTING", "AWAITING_METADATA_AND_QC", "QUARANTINE_RECUT", "QC_CLEAR", "UPLOADED", "SUBMITTED_PENDING", "BINNED"],
+  "clips": {
+    "<clip-id>": {
+      "file": "<clip-id>-final.mp4",
+      "state": "CUTTING",
+      "detail": "Free text: file, sha256, verdict/pack references, slot, blockers."
+    }
+  },
+  "note": "REBUILD 2026-10-28: every batch dir must contain batch-state.json. Each agent updates its clip's key on write. pipeline_stall_check.py reads this file directly; chat notices alone do not move state."
+}

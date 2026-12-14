@@ -1,0 +1,1036 @@
+{
+ "campaigns": {
+  "2-bears-1-cave": {
+   "actual_submitted_on": [
+    "trendsnip"
+   ],
+   "assigned": [
+    "trendsnip"
+   ],
+   "budget_left_usd": 3.04,
+   "id": "295e9879-4464-4a31-975d-1c7b3a80d359",
+   "name": "2 Bears 1 Cave Clipping",
+   "notes": "Episode link in TrendSnip bio (done). | PAUSED/OUT-OF-BUDGET verified signed-in 2026-10-29 16:25: detail page 'Joined \u00b7 Paused', $5,000/$5,000 spent, $0 remaining, Submit DISABLED ('out of budget'). Campaign absent from signed-in Your Campaigns + Discover lists (list absence alone is NOT the story \u2014 the detail page is Joined\u00b7Paused). NO new cuts/submits until the brand adds budget + resumes. Existing Pending 2 Bears clips still count views and settle IF budget resumes. Route held (not unbound) pending resume. [Budget checker 2026-10-29 16:42 IST: remaining=$0.0, accepting=False, paused=True \u2192 status paused\u2192dead.] [Budget checker 2026-12-09 21:12 IST: remaining=$3.04, accepting=False, paused=True \u2192 status dead\u2192not-accepting.]",
+   "rate": "$1/1K",
+   "status": "not-accepting",
+   "status_asof": "2026-12-09",
+   "tier": "C"
+  },
+  "antoine-sallis": {
+   "actual_submitted_on": [
+    "founder-codex"
+   ],
+   "assigned": [],
+   "budget_left_usd": 0.0,
+   "name": "Antoine Sallis",
+   "notes": "Submit disabled 2026-10-19 (brand reviewing, budget $3,209/$3,250). Max 3/day. 70% Tier-1 gate. Verify accept state before any new production. [Budget checker 2026-10-23 01:58 IST: remaining=$201.84, accepting=True, paused=False \u2192 status not-accepting\u2192live.] [2026-10-24 06:19 IST: budget $45.55 left, still accepting \u2014 near-exhausted, may close within 1-2 days; hold further Antoine production until next budget read.] [Budget checker 2026-10-24 10:42 IST: remaining=$0.0, accepting=False, paused=True \u2192 status live\u2192dead.] [2026-10-24 11:21 IST browser pass: campaign GONE from Your Campaigns entirely \u2014 not just paused. Dead confirmed.] Unrouted 2026-10-25 (dead). [Budget checker 2026-10-26 10:42 IST: remaining=$527.84, accepting=True, paused=False \u2192 status dead\u2192live.] | ROTATED OUT 2026-10-29 22:26 (Main, signed-in verified): Joined, Almost full, Submit still enabled; budget $137/$3,250 = 4.2% \u2014 below the 10% DEAD_ROTATE trigger. No new Antoine cuts. Today 19:14 Pending clip (OsmknihfrKo) stands; payout at risk if budget fills before review (page warns it may fill first). Founder Codex replacement scout dispatched (bench thin: IPX E-blocked, Michael Gene H-fail, Ivan Soto E/H-borderline). NOTE: this campaign flip-flopped before (dead Oct 24, revived Oct 26 on a top-up) \u2014 a future top-up would need a fresh route decision, not an auto-rebind. [2026-10-30 00:20 IST REVERT: doctor 00:12 budget refresh overwrote signed-in-verified values with PUBLIC data; signed-in governs.] usd restored 137 (signed-in 22:26 verify; matches budget_left). [Budget checker 2026-12-09 21:12 IST: remaining=$0.0, accepting=False, paused=True \u2192 status rotated-out\u2192dead.]",
+   "rate": "$2/1K",
+   "status": "dead",
+   "status_asof": "2026-12-09",
+   "tier": "A",
+   "id": "b46e43fd-8879-4ce6-a0fa-167d5f3e830d",
+   "budget_left": 137,
+   "budget_last_verified_ist": "2026-10-29 22:26"
+  },
+  "arena-club": {
+   "actual_submitted_on": [
+    "cliparena"
+   ],
+   "assigned": [
+    "cliparena"
+   ],
+   "budget_left_usd": 0.0,
+   "id": "13276873-a542-4fb4-bacd-665789e253fb",
+   "name": "Arena Club x ClipFarm",
+   "notes": "Official Drive footage ONLY. Tag @ArenaClubOfficial; NO gambling framing. 40% US is a target, not a gate. 30-min window enforced (proven). [Budget checker 2026-10-26 22:42 IST: remaining=$0.0, accepting=False, paused=True \u2192 status live\u2192dead.]",
+   "rate": "$1.25/1K YT",
+   "status": "dead",
+   "status_asof": "2026-10-26",
+   "tier": "B"
+  },
+  "bilf-podcast": {
+   "actual_submitted_on": [],
+   "assigned": [
+    "trendsnip"
+   ],
+   "budget_left_usd": 129.26,
+   "id": "088c2279-ab1d-4434-9ba0-6637ab9311fa",
+   "name": "BILF Podcast",
+   "notes": "Requirement: join Runback Discord (on the requirements checklist). [Budget checker 2026-12-09 21:12 IST: remaining=$129.26, accepting=False, paused=True \u2192 status live\u2192not-accepting.]",
+   "rate": "$2/1K",
+   "status": "not-accepting",
+   "status_asof": "2026-12-09",
+   "tier": "C"
+  },
+  "bobby-chandler-x-oceans": {
+   "actual_submitted_on": [
+    "seedthoughts",
+    "seersays"
+   ],
+   "assigned": [
+    "seersays",
+    "seedthoughts"
+   ],
+   "budget_left_usd": 19.04,
+   "name": "Bobby Chandler x Oceans.com",
+   "notes": "LIVE-VERIFIED 2026-10-30 (Bobby-09 submit): Joined, Submit enabled, $772.37/$1,000 spent ($227.63 left). Terms $1/1K min $3 max $20 on YT, TT AND IG \u2014 Bobby TT leg confirmed (5th TT-paying live campaign). Bio-link requirement: Oceans.com in bio (SeerSays bio verified 2026-10-28). Caption must tag @watchoceans + CTA, min 15s, no reposts. First submit attempt refused on post-time confirmation lag; retry after 3 min succeeded (known pattern, cf. epitalon). Prior note: MAIN HOUSE = SeerSays (Bishal's order 2026-10-23). Evidence (YouTube API, 2026-10-23): SeerSays Bobby = 960 views across 3 clips (Ky8Pyt0OrOA 713, I7C92a4eGyM 213, tfTbLIiImn8 34) vs SeedThoughts Bobby = 252 views across 11 clips \u2014 same content, ~4x the views on SeerSays. PRIORITY campaign in the faith lane while budget lasts ($241.80 left at 2026-10-23 check \u2014 race). SeedThoughts = overflow only, distinct edits, never the same file. Fresh Bobby supply = fresh moments from the one allowed source (KKJZyEZDQHQ) only; the batch8 files are retired duplicates of the SeedThoughts Pendings. SeerSays bio Oceans.com link VERIFIED 2026-10-28 in Studio (Links: \"Oceans.com\" -> https://oceans.com). [Signed-in verify 2026-10-30 08:40 IST at bobby-08 submit: Joined, Submit enabled, $771.07/$1,000 spent ($228.93 left), rates $1.00/1K min $3 max $20; pinned NONE, disclosure NONE (live page + Rules doc, all 3 pages); CTA in caption, \"A comment does not count\". Clip TcZaCVvWBD8 Pending, submission b18b2dc8-231f-40e0-bfc7-90ef51631b73.] [Budget checker 2026-12-09 21:12 IST: remaining=$19.04, accepting=False, paused=True \u2192 status thin\u2192not-accepting.]",
+   "rate": "$1/1K",
+   "status": "not-accepting",
+   "status_asof": "2026-12-09",
+   "tier": "C (3,000-view unlock)",
+   "id": "f4f0deda-83ba-4e74-86ff-830e703c3fc3"
+  },
+  "boxabl-official": {
+   "actual_submitted_on": [
+    "cliphustle",
+    "cliparena"
+   ],
+   "assigned": [
+    "cliphustle"
+   ],
+   "budget_left_usd": 117790.38,
+   "id": "188c3e39-7850-4896-94df-e7a5be0cfec3",
+   "name": "Boxabl Official Clipping",
+   "notes": "REINSTATED 2026-10-25 by Bishal: CELEBRITY HOOKS ONLY. Cut only moments where a recognizable celebrity face/moment (Elon Musk, FaZe Rug, Airrack, Enes Yilmazer, Orkun Isitmak, etc.) opens the clip in the first 2-3s, from the pre-approved list only (cliphustle/source/boxabl-official/urls.txt, 14 URLs). NO factory-tour-only cuts, NO generic Casita tours. Still: whole home shown, BOXABL on screen/out loud, bold captions, @boxabl credit, positive only, no mocking talent, NO Kanye ever, no stock/ticker mention, no raw rips. Boxabl x ASG stays DROPPED/DEAD ($4 left, paused) - reinstatement is Official only. Previous drop 2026-10-25 was for factory cuts (27 clips, 33 views, median 0); Data API showed other clippers' celebrity-hook Boxabl Shorts clearing 1,000+ views. 2026-10-25 20:24: ClipArena brought back for Boxabl (Bishal) alongside ClipHustle; caps raised 3->6 for both channels same day. 2026-10-30 15:28: clip 1 graham-fold-wrap-ship SHIPPED+PENDING (dfOXF_aGcJc, submission cc32fe56). Live budget $63,174/$85,000, terms $0.50/1K min $1 max $500, filtered Clips 47 Pending 47.",
+   "rate": "$0.50/1K",
+   "status": "live",
+   "status_asof": "2026-10-31",
+   "tier": "B",
+   "note": "2026-10-28 Retention-First lock: ClipHustle exclusive. ClipArena Boxabl removed (Sports/Cards only).",
+   "budget_verified_ist": "2026-10-31 09:40",
+   "last_verified_ist": "2026-10-31 09:40"
+  },
+  "boxabl-x-asg": {
+   "actual_submitted_on": [
+    "cliphustle",
+    "cliparena"
+   ],
+   "assigned": [],
+   "id": "c821e1c6-ba7e-4fd1-b5d2-449c2c1e2df6",
+   "name": "Boxabl x ASG",
+   "notes": "DROPPED 2026-10-25 by Bishal (no views). Whop leave NOT available via campaign page - browser check 2026-10-25 19:44-19:49 IST found no Leave control on either page; still shows Joined (ASG: Joined-Paused, $4 left). Map status dropped stops all new production; membership on Whop remains until a manual/support route is found. | DROPPED 2026-10-25 by Bishal (already dead/not-accepting, $3.65 left). Kept only as name-collision guard vs Boxabl Official. No production. | Previous: Budget exhausted 2026-10-20 \u2014 DO NOT PRODUCE. Kept in the map only to stop name-collision mistakes with Boxabl Official. [Budget checker 2026-10-24 00:12 IST: remaining=$3.65, accepting=False, paused=True \u2192 status dead\u2192not-accepting.] Unrouted 2026-10-25 (niche-clarity routing; entry kept only as a name-collision guard vs Boxabl Official). [Budget checker 2026-10-25 22:06 IST: remaining=$3.65, accepting=False, paused=True \u2192 status dropped\u2192not-accepting.] [2026-10-31 signed-in pass: no ASG-titled Boxabl campaign found; live Boxabl listings are Clip Farm Official + Phase 2 only. Do not confuse boxabl-x-asg with Boxabl Official.] [Budget checker 2026-12-09 21:12 IST: remaining=$0.0, accepting=False, paused=True \u2192 status not-accepting\u2192dead.]",
+   "rate": "$2/1K",
+   "status": "dead",
+   "status_asof": "2026-12-09",
+   "tier": "A",
+   "budget_left_usd": 0.0
+  },
+  "bryan-loritts-x-oceans": {
+   "actual_submitted_on": [],
+   "assigned": [
+    "seedthoughts",
+    "mindbloom",
+    "seersays"
+   ],
+   "budget_left_usd": 809,
+   "name": "Bryan Loritts x Oceans.com",
+   "notes": "Dropbox sermons; follow requirements doc; Oceans link in bio. [2026-12-10 performance review: seersays bound as additional route \u2014 Bobby route not-accepting, SeerSays is the proven sermon feed lane (Studio audit 2026-11-04: 9,632 views/28d, 95.3% feed), Oceans bio already verified on SeerSays 2026-10-21 per requirements checklist. Tier C 3,000-view unlock still applies; route binding is not a volume order.]",
+   "rate": "$1/1K",
+   "status": "live",
+   "status_asof": "2026-11-02 11:47 IST (submit-time live read)",
+   "tier": "C (3,000-view unlock)",
+   "id": "5996ecb6-a600-437d-9eb2-ab876af2ec2c",
+   "budget_left_public_usd": 27.56,
+   "budget_public_asof": "2026-12-11"
+  },
+  "bucket-golf": {
+   "actual_submitted_on": [],
+   "assigned": [
+    "pixelplays"
+   ],
+   "budget_left_usd": 0.0,
+   "name": "Bucket Golf",
+   "notes": "BRIEF READ 2026-10-26 (browser, joined page + SOP + Account Creation Guide): DEDICATED Bucket Golf fan page MANDATORY (new account, Bucket Golf username, approved pfp from official folder, bio with @bucketgolfgame + #fanpage + website link https://www.bucketgolfgame.com/?ref=pphrpego). Provided Shark Tank episode footage ONLY (Drive folder 1m7KlXOEVRufgbhfLHrm0nrVZsxW4jf6w). Tag @bucketgolfgame; hashtags #bucketgolf #BG2025 #ESPN in order + 1-2 unique. Min 15s, 9:16 1080x1920, hook 1-2s. MANDATORY 50%+ US audience (send demographics to support). NO botting; DO NOT comment back (rejection). No daily cap, no Discord, no pinned comment stated. Budget $1,295 left, 46 creators. VERDICT: NOT shippable from PixelPlays (general gaming, not a dedicated page) and the 50% US gate is unprovable on our ~0/India-seeded audience \u2014 needs a dedicated page AND a US-audience path; parked unless Bishal orders the dedicated page built.",
+   "rate": "$1.75/1K",
+   "status": "gated",
+   "status_asof": "2026-10-20",
+   "tier": "-",
+   "id": "d300fea8-aee3-4b99-b60b-73c898d05040",
+   "note": "2026-10-28 HOLD: uploads held until verification/access cleared \u2014 produce to local ready-queue only."
+  },
+  "clash-x-hoh": {
+   "actual_submitted_on": [
+    "ripvault",
+    "cliparena"
+   ],
+   "assigned": [],
+   "budget_left_usd": 0.0,
+   "name": "CLASH x HOH Clipping",
+   "notes": "No swearing (CLASH ban) \u2014 one clip sits HOLD in the ledger over an audible 'Damn'. [Budget checker 2026-10-24 00:12 IST: remaining=$0.0, accepting=False, paused=True \u2192 status live\u2192dead.] [Budget checker 2026-10-24 04:42 IST: remaining=$11.03, accepting=False, paused=True \u2192 status dead\u2192not-accepting.] [2026-10-24 11:21 IST browser pass: campaign GONE from Your Campaigns entirely \u2014 not just paused. Was not-accepting/paused at $11.03 since 04:42 IST; now removed. Pending submissions remain on the account.] [Budget checker 2026-10-24 16:12 IST: remaining=$11.03, accepting=False, paused=True \u2192 status dead\u2192not-accepting.] Unrouted 2026-10-25 (not-accepting / removed from Your Campaigns). [Budget checker 2026-12-12 10:46 IST: remaining=$0.0, accepting=False, paused=True \u2192 status not-accepting\u2192dead.]",
+   "rate": "$1.25/1K",
+   "status": "dead",
+   "status_asof": "2026-12-12",
+   "tier": "B",
+   "id": "68082037-4f0c-44cb-9658-732e9b48cd3d"
+  },
+  "clipfarm-solved-manson": {
+   "actual_submitted_on": [],
+   "assigned": [],
+   "budget_left_usd": 9228,
+   "id": "6bdc8e4b-3ebf-44f1-aedb-067589ca9c89",
+   "name": "ClipFarm x Solved w/ Mark Manson",
+   "notes": "Official Solved episodes only; tag @solvedpodcast; 40%+ Tier-1 audience target. | DEAD_ROTATE 2026-12-14 (48h perf review, signed-in): 11 pending, 5 shown, sum 12, mean 2.4, median 2, max 6, 0 at ~1,333 unlock - view trigger fired. Stop cuts, unbound from trendsnip+mindbloom, dossier archived. Replacement scout dispatched.",
+   "rate": "$1.25/1K",
+   "status": "rotated-out",
+   "status_asof": "2026-12-14 (signed-in perf review)",
+   "tier": "B",
+   "budget_left_public_usd": 0.0,
+   "budget_public_asof": "2026-12-09"
+  },
+  "daily-pastures": {
+   "actual_submitted_on": [],
+   "assigned": [],
+   "budget_left_usd": 0.0,
+   "name": "Daily Pastures",
+   "notes": "REPOST lane with mandatory PRE-APPROVAL (video ID + accounts) before posting; post file exactly as delivered; paid-partnership + AI labels ON. [Budget checker 2026-10-23 22:42 IST: remaining=$1100.0, accepting=False, paused=True \u2192 status live\u2192not-accepting.] Unrouted 2026-10-25 (not-accepting; re-route only to a faith-lane channel if it reopens). [Budget checker 2026-12-09 21:12 IST: remaining=$0.0, accepting=False, paused=True \u2192 status not-accepting\u2192dead.]",
+   "rate": "$1/1K",
+   "status": "dead",
+   "status_asof": "2026-12-09",
+   "tier": "D-by-unlock (5,000) \u2014 Bishal ordered join anyway (reach play)",
+   "id": "da3e6ccc-330c-4f7a-9ab5-b18be1dc72a0"
+  },
+  "fundingpips": {
+   "actual_submitted_on": [
+    "founder-codex"
+   ],
+   "assigned": [],
+   "name": "FundingPips Campaign",
+   "notes": "Budget exhausted \u2014 DO NOT PRODUCE. [Budget checker 2026-10-23 01:58 IST: remaining=$173.89, accepting=True, paused=False \u2192 status dead\u2192live.] [Budget checker 2026-10-25 04:42 IST: remaining=$0.0, accepting=False, paused=True \u2192 status live\u2192dead.] Unrouted 2026-10-25 (budget checker flipped DEAD at $0.00; niche-clarity rule: dead campaigns leave routing lists). [Budget checker 2026-10-25 22:06 IST: remaining=$57.56, accepting=True, paused=False \u2192 status dead\u2192live.] [Budget checker 2026-10-30 10:42 IST: remaining=$0.0, accepting=False, paused=True \u2192 status live\u2192dead.] [Budget checker 2026-10-30 16:42 IST: remaining=$1.64, accepting=True, paused=False \u2192 status dead\u2192live.] [Budget checker 2026-10-30 16:42 IST public flicker $0.00\u2192$1.64 (live) REVERTED by Main \u2014 unrouted, cannot fund one payout; standing truth dead $0.] [Budget checker 2026-10-30 22:42 IST: remaining=$2000.92, accepting=True, paused=False \u2192 status dead\u2192live.] [Budget checker 2026-10-30 22:42 IST public flip to live $2000.92 REVERTED by Main \u2014 public figure matches the NEW FundingPips listing c0c37381 ($1,999/$4,000, Researcher vetting 22:18), NOT a revival of this dead campaign; old campaign stays dead $0, new listing is a separate prospect needing a fresh route decision, never auto-rebound.] [Main fresh-route decision 2026-10-30 22:49 IST on new listing c0c37381: NOT ROUTED \u2014 Tier C unlock 2,223 requires Part H >=7, H est ~5-6 (trading-education) fails Track 2 before E; E also incomplete (files hidden). Stays PROSPECT, NOT QUEUED, no binding, no join-to-verify spend on a H-failed listing. Revisit only if a future vetting scores H >=7 with E evidence.] [Budget checker 2026-10-31 00:12 IST: remaining=$2000.7, accepting=True, paused=False \u2192 status dead\u2192live.] [Doctor budget refresh 2026-10-31 00:12 IST public flip to live REVERTED by Main \u2014 same new-listing confusion as 22:42; old campaign stays dead $0, new listing c0c37381 NOT ROUTED per Main decision 22:49.] [Budget checker 2026-10-31 04:42 IST: remaining=$2000.41, accepting=True, paused=False \u2192 status dead\u2192live.] [Budget checker 2026-10-31 04:49 IST public flip to live $2000.41 REVERTED by Main \u2014 same new-listing c0c37381 confusion as 22:42/00:12; old campaign stays dead $0, new listing NOT ROUTED per Main decision 2026-10-30 22:49.] [Budget checker 2026-10-31 10:42 IST: remaining=$2000.23, accepting=True, paused=False \u2192 status dead\u2192live.]",
+   "rate": "$15/1K",
+   "status": "live",
+   "status_asof": "2026-10-31",
+   "tier": "B",
+   "id": "c0c37381-e244-4643-98bd-edbff4bc1465",
+   "budget_left_usd": 1628.54
+  },
+  "gattouz0": {
+   "actual_submitted_on": [
+    "cliphustle"
+   ],
+   "assigned": [],
+   "name": "GATTOUZ0 CS2",
+   "notes": "REMOVED 2026-10-16 (needs ~111K views to unlock $20). No new production. [Budget checker 2026-10-23 02:13 IST: remaining=$4955.98, accepting=True, paused=False \u2192 status dead\u2192live.] Unrouted 2026-10-25 (no new production (removed 2026-10-16)).",
+   "rate": "$0.20/1K",
+   "status": "live",
+   "status_asof": "2026-10-23",
+   "tier": "D",
+   "id": "bc8f7d6a-3a31-4a4a-88ea-bb88245e418e",
+   "budget_left_usd": 235.12
+  },
+  "gym-molly": {
+   "actual_submitted_on": [],
+   "assigned": [
+    "repcircuit"
+   ],
+   "budget_left_usd": 0.0,
+   "id": "fcaf925e-81f1-483f-9a45-9cd040bac625",
+   "name": "Gym Molly",
+   "notes": "Joined; workflow-status notes dedicated pages required + post on ALL required platforms \u2014 confirm requirements before producing.",
+   "rate": "$1.50/1K",
+   "status": "verify",
+   "status_asof": "2026-10-20",
+   "tier": "B",
+   "note": "2026-10-28 HOLD: uploads held until verification/access cleared \u2014 produce to local ready-queue only."
+  },
+  "its-personal-podcast": {
+   "actual_submitted_on": [],
+   "assigned": [
+    "trendsnip"
+   ],
+   "budget_left_usd": 390.07,
+   "id": "6fe4c1aa-c8ca-4836-836b-01ab2540b337",
+   "name": "It's Personal Podcast",
+   "notes": "GATE: 3,000+ followers + 60-day-old account \u2014 new channels blocked until they qualify. Registry lists ClipCrave as the later lane; production plan assigns TrendSnip. Both recorded.",
+   "rate": "$2/1K",
+   "status": "gated",
+   "status_asof": "2026-10-21",
+   "tier": "A",
+   "note": "2026-10-28 HOLD: uploads held until verification/access cleared \u2014 produce to local ready-queue only."
+  },
+  "jacob-nachinson": {
+   "actual_submitted_on": [
+    "ledgerlens",
+    "mindbloom"
+   ],
+   "assigned": [],
+   "budget_left_usd": 1182,
+   "id": "5e4fe241-c51e-488c-8ba7-3575be36bbfe",
+   "name": "Jacob Nachinson",
+   "notes": "LIVE-VERIFIED 2026-10-30 (aod submit): Joined, Submit enabled, $4,264/$6,000 spent ($1,736 left) \u2014 shown before AND after submit; resolves $1,754 public vs $1,783 signed-in conflict. Terms $1/1K min $1.25 (1,250 views) max $200. Brief 'Must have logo', min clip 10s. BIO-FORMAT CHECK OWED: guidelines (Notion) require bio starting 'Main YT: @jacobnach' + link https://www.youtube.com/@jacobnach \u2014 verify LedgerLens bio matches. Prior note: DIVERGENCE: plan assigned MotiveWave/RepCircuit, actual submissions landed on LedgerLens + MindBloom (ledger evidence). Treat all four as valid routes until Bishal rules. [2026-10-27: MotiveWave rebranded to Blind Box Hunt (toy-hunt lane) \u2014 Jacob removed from its routes on lane grounds; LedgerLens route unaffected. Bishal to rule if overflow should return.] [2026-10-30 00:20 IST REVERT: doctor 00:12 budget refresh overwrote signed-in-verified values with PUBLIC data; signed-in governs.] usd restored 1782.87 (signed-in 16:26 verify). | 20:49 ghrp submit: live budget $4,304/$6,000 ($1,696 left), moved from $1,736 at aod 15:22. | DEAD_ROTATE 2026-12-14 (48h perf review, signed-in Content Rewards): 31 pending, 28 shown, sum 200, mean 7.1, median 4, max 68, 0 at 1,250 unlock - view trigger fired (>=6 clips >=72h avg <300 and <30% unlock, 0 at unlock). Stop cuts, unbound from ledgerlens, dossier archived. Replacement scout dispatched; no same-lane queued campaign in files passes Tier A/B + Part H >=7 with signed-in verification.",
+   "rate": "$1/1K",
+   "status": "rotated-out",
+   "status_asof": "2026-12-14 (signed-in perf review)",
+   "tier": "B",
+   "budget_last_verified_ist": "2026-10-29 16:26",
+   "budget_spent_usd": 4818,
+   "budget_left_public_usd": 0.0,
+   "budget_public_asof": "2026-12-09"
+  },
+  "juvon": {
+   "actual_submitted_on": [
+    "motivewave"
+   ],
+   "assigned": [],
+   "budget_left_usd": 169.92,
+   "id": "2002b997-3c92-46f9-b686-02892c352781",
+   "max": 150,
+   "min": 4.5,
+   "name": "Juvon Clips",
+   "notes": "Tag Juvon; bio link in MotiveWave MUST now be https://www.youtube.com/@CantFindJuvon (changed 2026-10-23 01:58 IST, was digitalwealthnetwork.org) \u2014 Studio-only update, still pending. Latest verified submit: gkH8AmhIn8A Pending 2026-10-22. [Budget checker 2026-10-27 00:12 IST: remaining=$500.84, accepting=False, paused=True \u2192 status live\u2192not-accepting.] [CLOSED 2026-10-27 11:09 IST: all 27 submissions Rejected, reason verbatim: The campaign owner requested a refund of the remaining budget. Campaign gone from the account (absent from Your Campaigns/Discover). Fixed v3 replacements unshippable; MotiveWave rebrand executed same day.] [Budget checker 2026-10-27 16:42 IST: remaining=$500.84, accepting=False, paused=True \u2192 status dead\u2192not-accepting.] [Budget checker 2026-10-28 22:42 IST: remaining=$0.0, accepting=False, paused=True \u2192 status not-accepting\u2192dead.] [Budget checker 2026-12-09 21:12 IST: remaining=$169.92, accepting=False, paused=True \u2192 status dead\u2192not-accepting.]",
+   "rate": "$3/1K",
+   "status": "not-accepting",
+   "status_asof": "2026-12-09",
+   "tier": "B"
+  },
+  "kyle-kirshner": {
+   "actual_submitted_on": [
+    "founder-codex",
+    "motivewave",
+    "ledgerlens"
+   ],
+   "assigned": [
+    "founder-codex"
+   ],
+   "budget_left_usd": 0.0,
+   "name": "Kyle Kirshner Clipping",
+   "notes": "Whop-verified 2026-10-29 21:33: Joined, NOT ACCEPTING \u2014 Submit DISABLED: \"Not accepting clips while the brand reviews earlier ones or adds budget. Your drafts are safe.\" Budget $1,363/$1,500, $137 remaining (Almost full). Kyle-01 GbVapYslpoM uploaded 21:30 NOT submitted (window moot while closed; re-post needed if it reopens after window lapses). BIO GAP (Guidelines): Founder Codex bio lacks \"Follow KyleKirshner12 for more\" \u2014 fix in flight 21:33. Prior note: Finance lane-routing spread it to all open finance channels (ledger evidence). Budget nearly gone \u2014 race. [Budget checker 2026-10-29 22:42 IST: remaining=$136.78, accepting=True, paused=False \u2192 status not-accepting\u2192live.] | REVERTED 2026-10-29 22:48 by Main: public budget checker flipped status to live (22:42, $136.78, accepting=True) \u2014 reverted because signed-in 21:33/21:38/22:00 all showed Submit DISABLED; signed-in governs, public accepting flag unreliable for Kyle (recurring discrepancy). Public $136.78 corroborates signed-in $137 within rounding. Fresh signed-in re-verify dispatched 22:48; flip back to live ONLY on signed-in accepting evidence. Kyle-02 stays HELD. | CONFIRMED 2026-10-29 22:53 (signed-in re-verify): still Joined, Not accepting clips, Submit DISABLED, $137/$1,500 \u2014 NO change since 22:00. The 22:42 public flip to live is definitively a public-page misread, revert stands. Submissions filter: 49 Kyle clips, 0 Approved, 49 Pending, newest dated Oct 28 (no Oct 29 submission visible). [Budget checker 2026-10-30 00:12 IST: remaining=$136.78, accepting=True, paused=False \u2192 status not-accepting\u2192live.] [2026-10-30 00:20 IST REVERT: doctor 00:12 budget refresh overwrote signed-in-verified values with PUBLIC data; signed-in governs.] Status restored not-accepting, usd restored 137 (signed-in 22:53 verify). Public accepting flag unreliable for Kyle \u2014 refresh jobs must not overwrite signed-in-verified status/budgets. [Budget checker 2026-10-30 04:42 IST: remaining=$136.76, accepting=True, paused=False \u2192 status not-accepting\u2192live.] [2026-10-30 04:47 IST REVERT: budget checker 04:42 flipped status to live on PUBLIC data ($136.76, accepting=True) \u2014 third occurrence of the known Kyle public misread (22:42, 00:12, 04:42); signed-in 22:53 verify (Not accepting, Submit DISABLED, $137) governs. Status restored not-accepting, usd restored 137. Flip back to live ONLY on fresh signed-in accepting evidence; signed-in re-verify dispatched 04:47.] | CONFIRMED 2026-10-30 04:57 (fresh signed-in re-verify): still Joined, Not accepting clips, Submit DISABLED, $1,363/$1,500, $137 remaining \u2014 NO change. The 04:42 public flip to live is definitively the third public-page misread (22:42, 00:12, 04:42); revert stands. Kyle-02 stays HELD. [Budget checker 2026-10-30 10:42 IST: remaining=$136.73, accepting=True, paused=False \u2192 status not-accepting\u2192live.] [Budget checker 2026-10-30 10:42 IST public flip to live REVERTED by Main \u2014 signed-in 2026-10-30 04:57 IST confirmed NOT ACCEPTING; public data never overwrites signed-in status.] [Budget checker 2026-10-30 16:42 IST: remaining=$136.68, accepting=True, paused=False \u2192 status not-accepting\u2192live.] [Budget checker 2026-10-30 16:42 IST public flip to live REVERTED by Main \u2014 5th identical public flip; signed-in 2026-10-30 04:57 IST confirmed NOT ACCEPTING, Submit DISABLED; public data never overwrites signed-in status.] [Budget checker 2026-10-30 22:42 IST: remaining=$136.68, accepting=True, paused=False \u2192 status not-accepting\u2192live.] [Budget checker 2026-10-30 22:42 IST public flip to live REVERTED by Main \u2014 6th identical public flip; signed-in 2026-10-30 04:57 IST confirmed NOT ACCEPTING, Submit DISABLED; public data never overwrites signed-in status.] [Budget checker 2026-10-31 00:12 IST: remaining=$136.67, accepting=True, paused=False \u2192 status not-accepting\u2192live.] [Doctor budget refresh 2026-10-31 00:12 IST public flip to live REVERTED by Main \u2014 7th flip; the doctor refresh is a flip vector too, not just the 6h checker. Signed-in 2026-10-30 04:57 IST NOT ACCEPTING governs.] [Budget checker 2026-10-31 04:42 IST: remaining=$2.02, accepting=True, paused=False \u2192 status not-accepting\u2192live.] [Budget checker 2026-10-31 04:49 IST public flip to live REVERTED by Main \u2014 8th identical public flip; signed-in 2026-10-30 04:57 IST NOT ACCEPTING governs. Public remaining this run $2.02 (down from $136.67) noted, status NOT restored to live on public data alone.] [Budget checker 2026-10-31 10:42 IST: remaining=$1.95, accepting=True, paused=False \u2192 status not-accepting\u2192live.] [REVERT 2026-10-31 ~10:47 IST (9th public flip): budget checker 10:42 IST public $1.95/accepting=True reverted to signed-in truth \u2014 Joined, NOT ACCEPTING, Submit DISABLED, $137/$1,500 (signed-in 2026-10-30 04:57 IST). Public data never overwrites signed-in status. Kyle-02 HELD; never upload into a closed campaign.] [SIGNED-IN 2026-10-31 11:19: Joined NOT ACCEPTING confirmed, Submit disabled, $1,498/$1,500 spent = $2 remaining. Public $1.95 \"accepting again\" claim DENIED on acceptance (signed-in $2 governs). Kyle-02 stays HELD.] [Budget checker 2026-10-31 16:42 IST: remaining=$0.0, accepting=False, paused=True \u2192 status live\u2192dead.]",
+   "rate": "$3/1K",
+   "status": "dead",
+   "status_asof": "2026-10-31",
+   "tier": "A",
+   "id": "e1db590b-fc02-441b-920a-0497e2b1404e",
+   "budget_last_verified_ist": "2026-10-30 04:57"
+  },
+  "la-martingale": {
+   "actual_submitted_on": [],
+   "assigned": [],
+   "budget_left_usd": 0.0,
+   "id": "ce89098b-b3bd-496c-b642-d8528eb83051",
+   "name": "La Martingale",
+   "notes": "FRENCH-only content/audience \u2014 niche flag. Unrouted 2026-10-25 (French-only, off-lane for TrendSnip podcasts; needs a French-lane decision). [Budget checker 2026-12-09 21:12 IST: remaining=$0.0, accepting=False, paused=True \u2192 status live\u2192dead.]",
+   "rate": "$2/1K",
+   "status": "dead",
+   "status_asof": "2026-12-09",
+   "tier": "B"
+  },
+  "maxim-hair": {
+   "actual_submitted_on": [],
+   "assigned": [],
+   "budget_left_usd": 0.0,
+   "id": "efa2656a-b0c0-4021-8ca5-1210c5dec94c",
+   "name": "Maxim Hair Restoration",
+   "notes": "GATE: 30%+ US audience + mandatory demographics screenshot per submission. NO production until analytics clear the gate. Unrouted 2026-10-25 (gated AND off-lane for ClipHustle (housing) / ClipArena (sports/cards)).",
+   "rate": "$5/1K",
+   "status": "gated",
+   "status_asof": "2026-10-16",
+   "tier": "A-by-views, gated"
+  },
+  "mr-pa": {
+   "actual_submitted_on": [],
+   "assigned": [],
+   "name": "Mr. Pa Clipping",
+   "notes": "LIVE-VERIFIED 2026-10-30 (MrPa-01 submit): Joined, Submit enabled, $2,120/$10,000 spent ($7,880 left). Live Whop terms: YT $0.80/1K min $1.20 (1,500 views) max $300; TT + IG $1.75/1K min $1.75 max $300 \u2014 TT LEG CONFIRMED. Linked guidelines doc still lists older YT $0.90/1K; live page governs. Bio-link rule scoped to Dedicated Pages only (Target brand page link; TT under 1,000 followers: tag official account + CTA, add link at 1,000). No pinned/disclosure requirement. Prior note: Joined (browser-verified 2026-10-27). Blind-box plush, Target CTA. YT $0.90/1K min $1.35 max $300; budget $8,218 left. NO minimum clip length stated. Requires #mrpa + tag @IconicDropsOfficial in ALL content + subtle Target CTA; 30% Tier-1 (US/CA/UK) gate; engagement >=0.20%. Dedicated-page only. VETTING Parts A-D DONE 2026-10-27 (dossier campaign-dossiers/mr-pa.md): Part B rep creators = three 'Mr. Pa Finds' fan channels (all Oct 2026, 5-9 subs), recent Shorts avg ~700-920, best 1,325; unlock needs 1,500 views/clip (above median, not a given). Part C: shortest proven winner 11s (top Shorts 11-17s); claim-first titles mirroring proven posts; #mrpa first + @IconicDropsOfficial + Target CTA. Part D VERDICT: FITS Blind Box Hunt lane (MotiveWave rebrand) \u2014 toy-hunt content, no lane bend. UNROUTED: routes to MotiveWave-as-Blind-Box-Hunt only after Juvon wave completes + rebrand executes (Bishal 2026-10-26 21:04). ROUTED 2026-10-27 11:18 IST: MotiveWave rebranded to Blind Box Hunt in Studio (Bishal yes, same day) \u2014 Mr. Pa is its launch campaign. | DEAD_ROTATE 2026-12-14 (48h perf review, signed-in): 9 pending, 9 shown, sum 93, mean 10.3, median 9, max 23, 0 at 1,500 unlock - view trigger fired. Stop cuts, unbound from motivewave, dossier archived. Replacement scout dispatched.",
+   "rate": "$0.80/1K YT, $1.75/1K TT/IG",
+   "status": "rotated-out",
+   "status_asof": "2026-12-14 (signed-in perf review)",
+   "tier": "-",
+   "id": "5944ed5a-9ee0-47d1-8545-2bbf614ac18b",
+   "budget_left_usd": 7429.67,
+   "budget_last_verified_ist": "2026-10-31 12:21",
+   "budget_left_public_usd": 0.0,
+   "budget_public_asof": "2026-12-09"
+  },
+  "please-like-me": {
+   "actual_submitted_on": [
+    "cliparena"
+   ],
+   "assigned": [],
+   "budget_left_usd": 1.0,
+   "id": "862692c5-ef92-470f-9c15-5c244db5668c",
+   "name": "Please Like Me (TV Show)",
+   "notes": "Registry assigns ClipHustle; footage + production have lived on ClipArena. Approved Dropbox assets ONLY. Budget figure is stale (Oct 16) \u2014 verify. [Budget checker 2026-10-23 01:58 IST: remaining=$0.26, accepting=False, paused=True \u2192 status live\u2192not-accepting.] Unrouted 2026-10-25 (not-accepting).",
+   "rate": "$1/1K",
+   "status": "not-accepting",
+   "status_asof": "2026-10-23",
+   "tier": "C"
+  },
+  "ryan-zofay": {
+   "actual_submitted_on": [],
+   "assigned": [],
+   "id": "926e1b7f-1030-4333-a557-f99d9f891437",
+   "name": "Ryan Zofay",
+   "notes": "No YouTube payout \u2014 do not produce for YT. Unrouted 2026-10-25 (yt-no \u2014 no YouTube payout).",
+   "rate": "$0.75/1K IG/TT only",
+   "status": "yt-no",
+   "status_asof": "2026-10-20",
+   "tier": "-",
+   "budget_left_usd": 1980.32
+  },
+  "warhammer-40k": {
+   "actual_submitted_on": [
+    "pixelplays",
+    "lootlocker"
+   ],
+   "assigned": [],
+   "budget_left_usd": 11.12,
+   "id": "147ba7f1-212f-46b4-8499-e09cc95cbdfe",
+   "name": "Warhammer 40,000: Dark Heresy",
+   "notes": "Brand reviewing \u2014 campaign page unreachable in the Oct 22 sweep; 4 clips parked Blocked in the ledger. Budget also nearly gone ($12/$3,000 at Oct 21 sweep). [Budget checker 2026-10-23 01:58 IST: remaining=$0.0, accepting=False, paused=True \u2192 status not-accepting\u2192dead.] [Budget checker 2026-10-23 22:42 IST: remaining=$3.99, accepting=False, paused=True \u2192 status dead\u2192not-accepting.] Unrouted 2026-10-25 (not-accepting).",
+   "rate": "$2/1K",
+   "status": "not-accepting",
+   "status_asof": "2026-10-23",
+   "tier": "A-by-views"
+  },
+  "zeds-dead": {
+   "actual_submitted_on": [],
+   "assigned": [],
+   "budget_left_usd": 0.0,
+   "name": "ZEDS DEAD",
+   "notes": "SIGNED-IN VERIFIED 2026-10-30 (browser task): Joined badge shown, accepting ('$330 still up for grabs'), Submit enabled. Budget $1,420/$1,750 ($330 left). Rates $3.50/1K all platforms, min $3.50, max $175. No separate views-to-unlock field displayed; min $3.50 at $3.50/1K implies ~1,000 views (Tier A by inference, not a displayed threshold). Requirements doc EXISTS and is readable: campaign page > Reference materials > 'Zeds dead Requirements Doc.docx' (view-only). No follower/geo/age requirement on the page itself; brief points to the doc. ClipCrave production STILL GATED: doc contents read + footage staging + route call owed. Public-list absence was a public-data artifact only \u2014 signed-in governs. Prior note: Budget race \u2014 $213 left at last check. Unrouted 2026-10-25 (ClipCrave lane undecided).  DOC READ 2026-10-30 (signed-in, full 5-page doc): route conditions in own words \u2014 a dedicated bass/dubstep-garage-style fan page, created fresh and warmed up 24h before use; ONLY official content-folder footage (outside/unlisted footage rejected); tag the official account in every caption (never in on-screen text); max 5 hashtags from the doc list; short curiosity-driven captions; no duration minimum/maximum stated; no bio-link, pinned-comment, disclosure, or community-join requirement stated; no follower minimum stated; audience primarily Tier 1-2 (30%+ Tier 3 risks removal); posts must stay up at least 30 days; profile picture required and location must not be hidden; no other-artist content or backing music; no low-quality/AI/over-edited content. ROUTE CALL 2026-10-30: doc condition CLEARED, production STILL GATED \u2014 clipcrave/source/ holds only an empty 'solved' subdir (zero official-folder footage), and the fresh-page + 24h warm-up is not yet evidenced for a ZEDS-dedicated page. No cuts until official-folder footage is staged and the page/warm-up is verified. [2026-11-01 11:35 IST signed-in verify: Joined \u00b7 Almost full, Submit enabled, $1,724/$1,750 spent, $26 left, $3.50/1K min $3.50 max $175 all platforms; almost-full notice: may fill before review. Budget 1.5% < 10% rotation trigger; production gate still closed (no official footage, no warmed page).] ROTATED OUT 2026-11-01: budget 1.5% ($26/$1,750 signed-in 11:35) below 10% rotation trigger; unbound from ClipCrave on Researcher Kanine ROUTE verdict (new Kanine-dedicated channel, not ClipCrave). No production ever shipped (gate stayed closed). [Budget checker 2026-11-01 22:42 IST: remaining=$0.0, accepting=False, paused=True \u2192 status rotated-out\u2192dead.] [Budget checker 2026-11-02 16:42 IST: remaining=$349.79, accepting=True, paused=False \u2192 status dead\u2192live.] [Budget checker 2026-12-09 21:12 IST: remaining=$0.0, accepting=False, paused=True \u2192 status live\u2192dead.]",
+   "rate": "$3.50/1K",
+   "status": "dead",
+   "status_asof": "2026-12-09",
+   "tier": "B",
+   "id": "ca687cd4-66d8-4408-bcd9-48208d249841"
+  },
+  "lovable-clipping": {
+   "name": "Lovable Clipping",
+   "id": null,
+   "rate": "",
+   "status": "verify",
+   "status_asof": "2026-10-23",
+   "budget_left_usd": null,
+   "notes": "Channel RESOLVED 2026-10-23: Founder Codex (4 YT clips sejL4053_SE, vFMRhng2zmg, _8edynfHFlE, uKqgD0pJ1Uw + 1 IG reel Dd0urCDF4gz, all Pending, submitted Sep 28-29 2026, verified via Whop reconciliation + oEmbed). Campaign ID and budget/accepting state still unverified - do not produce until the budget checker can see it."
+  },
+  "forgegui": {
+   "name": "ForgeGUI Clipping [Roblox]",
+   "id": "1db63081-715e-4e04-9b11-fbc1d4e8e700",
+   "rate": "$0.50/1K YT ($1.00 TT/IG)",
+   "status": "gated",
+   "status_asof": "2026-10-23",
+   "budget_left_usd": 10479.03,
+   "notes": "JOINED 2026-10-23 (browser-verified: badge Joined, Submit clip unlocked). By BloxClips. Page budget $6,009 left of $189,653, 'Almost full' warning; guide claims budget refills monthly. GATED on the campaign's own rules: 40%+ Tier 1 audience required + demographics must be shared - production waits on a Tier-1 analytics check for pixelplays/lootlocker. Hard requirements in campaign-requirements-checklist.md (Discord join, exact bio, hashtag order + FTC disclosure placement, CTA + logo 3s, pinned comment, max 3 posts/day/account, no AI thumbnails). [2026-10-26: LootLocker rebranded to ForgeGUI Clips in Studio (bio dash-version, \">\" unpublishable); routes to lootlocker ONLY now. PixelPlays removed (not Roblox-based). Production: provided footage only, logo >=3s, #forgeguipartner FIRST, max 3/day. Bio deviation (dash vs \">\") disclosed to Bishal; approved 17:22.]",
+   "assigned": [
+    "lootlocker"
+   ],
+   "note": "2026-10-28 HOLD: uploads held until verification/access cleared \u2014 produce to local ready-queue only."
+  },
+  "reuben-a-geimah": {
+   "id": "414e37c7-4e33-49d1-a883-43ad6bb9b552",
+   "name": "Reuben A Geimah",
+   "rate": "$1.50/1K",
+   "min": 1.5,
+   "max": 150,
+   "budget_left_usd": 2958,
+   "status": "rotated-out",
+   "status_asof": "2026-12-14 (signed-in perf review)",
+   "tier": "A",
+   "assigned": [],
+   "notes": "Joined 2026-10-23 (browser, standing auto-join rule; vetted clean). Founder & Army Vet motivational brand (CFROI Studio). YT $1.50/1K min $1.50 (1,000 views unlock), IG $2/1K. No public rules section; ref materials unlock on join. [Joined brief read 2026-10-26: ID 414e37c7-4e33-49d1-a883-43ad6bb9b552, YT $1.50/1K min $1.50 max $150, IG $2/1K min $2 max $200, budget $3,082/$5,000, 25 clippers, 40% USA gate. HARD: min 40s NO exceptions (target 41s); burned CTA#1 \"Follow Main Page @ReubenaGeimahOFC\" full duration lower-middle; burned CTA#2 \"Comment BENEFIT to learn more about\" last 10-12s; missing either = rejected. Tags @ReubenaGeimahOFC + #veterans #VABenefits #VAdisability; caption = hook + credit + follow CTA. NO logo requirement. NO swearing rule found (hell neither allowed nor banned). No pinned-comment/disclosure/community rule. No exclusive source restriction (direct copy/repost without own edit = rejected). Page setup: YT channel name should reference Reuben, description \"Official fanpage of Reuben A. Geimah\" + link to main channel, profile pic must be Reuben; dedicated page only; clips live 30 days; YT clips ALSO require >=1 IG post. Wave 1 as cut (21-29s, no CTAs) CANNOT ship \u2014 v2 re-cut at 41s + CTAs ordered 2026-10-26.] [2026-10-31 10:51 IST live submit: budget $2,981/$5,000 left; YT terms $1.50/1K min $1.50 max $150 (IG $2/1K min $2 max $200); joined page Dos: \"Refer to Google Doc for Campaign Requirements 40% USA Required\"; no pinned/disclosure shown.] [2026-10-31 14:19 IST live submit: budget $2,969/$5,000 left; YT terms $1.50/1K min $1.50 max $150; no pinned/disclosure shown.] | DEAD_ROTATE 2026-12-14 (48h perf review, signed-in): ALL 18 submissions Rejected (0 pending/approved; ledger stale Pending), shown sum 57, mean 3.6, max 10; sampled reason verbatim \"Doesn't meet requirement\" (MymdBWjhGY8). >=2-rejection trigger fired 9x over. Stop cuts, unbound from repcircuit, dossier archived. Do NOT produce the 12-clip queue target for this campaign.",
+   "budget_left_public_usd": 6.0,
+   "budget_public_asof": "2026-12-09"
+  },
+  "flightdeck-app": {
+   "name": "Flightdeck App Clipping",
+   "id": "187aab3d-899e-4fc6-a56f-65977109adc0",
+   "rate": "1.50",
+   "min_payout_usd": 1.0,
+   "max_payout_usd": 300.0,
+   "views_to_unlock": 741,
+   "tier": "A",
+   "status": "dead",
+   "status_asof": "2026-12-09",
+   "budget_left_usd": 0.0,
+   "assigned": [],
+   "notes": "JOINED 2026-10-24 (auto-join rule, browser-verified Joined badge). Join-gated rule: 'No reposted or recycled content'. Brief bullets: 40%+ T1 AUD (US,UK,CA,AUS); app name must be mentioned in post; video or slide formats; full guidelines + content bank linked. Ref materials (3): Brief, Footage, Account Warmup Guide (Google Drive, not downloaded). TERM FLAG: brief says 'Build a dedicated page, post daily, and grow it' \u2014 channel assignment needs Bishal's call. [Budget checker 2026-12-09 21:12 IST: remaining=$0.0, accepting=False, paused=True \u2192 status joined\u2192dead.]"
+  },
+  "kai-cenat": {
+   "actual_submitted_on": [],
+   "assigned": [],
+   "budget_left_usd": 0.0,
+   "id": "44a3ffcb-d4a1-492b-94a4-704919950246",
+   "name": "$10,000 Kai Cenat Campaign",
+   "notes": "Reach (Verified Agency). POOL campaign, NOT fixed CPM: $10,000 split by approved-view share, 350,000 total views minimum to qualify. Content window 10.21-10.31 only, Kai Cenat main focus, source his Twitch/YouTube, #KaiCenat tag required, 50%+ native-English audience gate. NO AI content, no botting, no negative portrayal, no logos \u2014 one strike = banned from ALL Reach campaigns. Platforms: TikTok/IG Reels/YT Shorts. Reach recommends a dedicated Kai clipping account. Joined 2026-10-24; channel assignment pending Bishal call. [Budget checker 2026-11-01 10:42 IST: remaining=$0.0, accepting=False, paused=False \u2192 status joined\u2192dead.]",
+   "rate": "pool $10K share",
+   "status": "dead",
+   "status_asof": "2026-11-01",
+   "tier": "pool (350K-view qualifier)"
+  },
+  "don-benitez-raids": {
+   "name": "Clip Don's Raids (Twitch Raids but on YT)",
+   "id": "e7d41210-0f7e-4385-87e7-f708d73f6720",
+   "rate": "$0.50/1K YT only",
+   "min_payout_usd": 0.5,
+   "max_payout_usd": 500.0,
+   "budget_left_usd": 819.53,
+   "status": "joined",
+   "status_asof": "2026-10-30 12:20 IST (submit-time live read)",
+   "tier": "first-payout (Discover section)",
+   "assigned": [
+    "pixelplays"
+   ],
+   "notes": "JOINED 2026-10-25 (Bishal approved, join-to-unlock-rules). Agency: (Parasocial with) Don Benitez, Entertainment, CPM, Accepting clips, 28 creators. THE 1 RULE: include 1+ seconds of Don Benitez in the video (his face; hype segment at end of his streams supplies it). Brief: raided person @ FIRST in description, then @ParasocialwithDonBenitez. Content requirement listed: Share audience demographics. Sources: raids VOD list w/ timestamps (YT Posts page), Don streams playlist, rules doc. Content: raids + any Don stream content; raided streamers span many games (variety). Avg clipper earns $0.25; top clippers ~$22.70/$22.13/$18.58; 236.6K total views across approved clips. NOT YET ROUTED: lane fit = gaming (PixelPlays/LootLocker) pending Bishal routing call + creator-audience research. ROUTED 2026-10-26 (Bishal, options tap): PixelPlays only. Lane fit: gaming (variety raids across games) matches PixelPlays gaming lane. LootLocker stays on Bucket Golf/ForgeGUI (gated). Vetting Parts B-D + joined-brief re-read owed before first cut. [Brief re-read 2026-10-26: page name \"Clip Don's Raids (Twitch Raids but on YT)\", (Parasocial with) Don Benitez, YT CPM $0.50/1K min $0.50 max $500, budget $841/$1,000, Submit clip unlocked. Rules: Don face >=1s; description = raided @ FIRST then @ParasocialwithDonBenitez; content req = Share audience demographics (format/timing unstated). Sources: raids+timestamps via @ParasocialwithDonBenitez Posts page; Don streams playlist PLGY_NbuTeoP2IlBe-u1CUQ7WjYmgTDerX; recommended raids playlist PLWOJEItnTPKs; rules doc 1Ped-axOsvbKJkMNk_h_9UZsKlsikFTGBSYS7FYMoiDw. NO account-age/follower/dedicated-account gate found on page or rules doc. Top clippers avg $0.23; 242.5K views approved.] [2026-10-30 00:20 IST REVERT: doctor 00:12 budget refresh overwrote signed-in-verified values with PUBLIC data; signed-in governs.] usd restored 828.59 (signed-in 22:20 verify).",
+   "budget_last_verified_ist": "2026-10-29 22:20",
+   "budget_left_public_usd": 784.14,
+   "budget_public_asof": "2026-12-10"
+  },
+  "scrub-or-die": {
+   "name": "Scrub or Die [Horror Game]",
+   "id": "38bf82b8-47f0-4956-a0f8-9a4c73ba0a1f",
+   "agency": "BloxClips",
+   "status": "rotated-out",
+   "assigned": [],
+   "tier": "B",
+   "yt_rate": 0.8,
+   "yt_min": 0.8,
+   "yt_max": 300.0,
+   "budget_left": 0,
+   "budget_total": 7000,
+   "notes": "BRIEF READ 2026-10-26 (browser, joined page + Campaign Guide): Roblox-focused accounts ONLY (no dedicated Scrub page/bio/pfp required). Provided footage: footage.bloxclips.com/scrub-or-die-campaign. Name \"Scrub or Die\" must be SPOKEN in video + end CTA to play on Roblox. No hashtags/@-tags stated. Engagement gate 1% (post-publish). No min/max length, no daily cap, no geo gate. Discord BloxClips REQUIRED (already joined 2026-10-26). Brief says add your own narration/creative concept (narration layer cleared for this campaign). Budget $3,785 left, 769 creators. ROUTE QUESTION 2026-10-26: ForgeGUI Clips qualifies as Roblox-focused but is ForgeGUI-branded \u2014 routing Scrub there dilutes the ForgeGUI page; needs Bishal call. | BIND 2026-10-29 22:25 (Main, signed-in verify): Joined + Submit enabled (accepting); 3 v2 Pending confirmed Oct 27 (C_Of8pOTJUY, xKuDSbF0Yxk, mEtQVUHDSWg); budget live $1,611/$7,000 (23.0%, corrects map 5267 + dossier 1722.9); full brief + Campaign Guide re-read (no duration/tag/@/bio/pinned/disclosure requirements; geo rule English OR 40% T1 \u2014 English narration satisfies); AUDIO_MODE DUCKED_MUSIC_ALLOWED confirmed (no music ban in full 9 creator requirements); Discord BloxClips joined 2026-10-26; dilution decision: bind \u2014 ForgeGUI is Roblox-focused, Scrub is a Roblox game, no competing-brand conflict. [2026-10-30 00:20 IST REVERT: doctor 00:12 budget refresh overwrote signed-in-verified values with PUBLIC data; signed-in governs.] usd restored 1611 (signed-in 22:25 verify; matches budget_left). [Pull A 2026-10-30 17:06 IST: Joined + accepting, Submit enabled, $1,273/$7,000 live, $0.80/1K all platforms min $0.80 max $300; no pinned/bio/disclosure/tags/hashtags/duration requirement on page; Discord Required per guide (joined 2026-10-26).] [2026-10-31 14:23 IST live submit: budget $955/$7,000 left (signed-in $6,045/$7,000 used); supersedes conflicting 1611/965.99/1273 figures \u2014 signed-in governs.] [Budget checker 2026-11-02 04:42 IST: remaining=$0.0, accepting=False, paused=True \u2192 status assigned\u2192dead.] [2026-11-02 11:39 IST SIGNED-IN VERIFY (browser, bishalsrkr): Joined \u00b7 Paused, NOT accepting, Submit DISABLED, budget $0/$7,000 remaining. Banner: \"Out of budget since Nov 2. Scheduled payouts still go out. Your views keep counting, and new earnings settle if the brand adds budget and resumes.\" Confirms the 2026-11-02 04:42 public flip (dead/$0/paused); supersedes the stale 2026-10-31 signed-in $955. ROTATION EXECUTED 2026-11-02 (rule c: budget 0%): unbound from lootlocker/ForgeGUI, backlog already cleared 2026-10-31 (slime, chaos, bank all Pending \u2014 scheduled payouts still go out per banner). RESUME CONDITION: brand adds budget + resumes \u2014 reopening needs a fresh signed-in read, never a public read alone (row is now guard-governed).]",
+   "budget_left_usd": 0.0,
+   "budget_last_verified_ist": "2026-10-29 22:25",
+   "status_asof": "2026-11-02 11:39 IST (signed-in)",
+   "budget_left_public_usd": 0.0,
+   "budget_public_asof": "2026-11-02"
+  },
+  "hardscope-unpacked": {
+   "name": "HardScope UnPacked Episode 3 x ClipFarm",
+   "id": "db7f38ed-20ee-40aa-aa7c-658592ddcbf1",
+   "agency": "Clip Farm",
+   "status": "dead",
+   "assigned": [],
+   "tier": "B (top edge)",
+   "yt_rate": 1.0,
+   "yt_min": 2.0,
+   "yt_max": 200.0,
+   "budget_left": 2070,
+   "budget_total": 2070,
+   "notes": "VETTED 2026-10-25 Parts A-C. YT $1/1K min $2 -> 2222 net Tier B. Budget untouched $2070, YT slice $1387, 0 creators (fresh episode listing). Show: HardScope new creator-led studio ($4M+, series premiering Sep-Nov 2026); Unpacked with MatCrackz = collectibles show, Ep3 = David Dobrik. VERDICT: PARK - entertainment/collectibles matches no existing lane; footage-source/copyright rules for a third-party show hidden until join (1 rule + 1 file). [Budget checker 2026-12-09 21:12 IST: remaining=$0.0, accepting=False, paused=True \u2192 status vetted\u2192dead.]",
+   "budget_left_usd": 0.0,
+   "status_asof": "2026-12-09"
+  },
+  "parkerryt": {
+   "name": "PARKERRYT",
+   "id": "e41de449-3eca-4343-a11c-b194e7a3379a",
+   "agency": "ClipHaus",
+   "status": "assigned",
+   "assigned": [
+    "ripvault"
+   ],
+   "tier": "A (boundary)",
+   "yt_rate": 0.5,
+   "yt_min": 0.5,
+   "yt_max": 150.0,
+   "budget_left": 1749,
+   "budget_total": 2491,
+   "notes": "VETTED 2026-10-25 Part A (section deep-check batch 2). YT $0.50/1K min $0.50 -> 1111 net Tier A boundary. Budget $1906 left, 70 creators, accepting, no gates visible, 2 ref files hidden. Streamer clipping (Parkerr). VERDICT: ROUTE CANDIDATE to gaming lane (PixelPlays/LootLocker) pending join-gated files. One of 3 gaming candidates (Don, Scrub, PARKERRYT) for 2 channels - Bishal pick needed. CAPTURE 2026-10-29 12:31 IST (signed-in page): Joined + accepting, Submit active; YT $0.50/1K min $0.50 max $150; budget $1,749/$2,491 remaining (budget_left_usd already current); brief: hook 1-3s, no dead time, fast pacing, captions, zooms/cuts/SFX, standalone, Parkerr Twitch stamp every clip; agency ClipHaus Verified; page names Parkerr, global search @parkerryt matches title; no unlock/audience/geo shown on page; RULES Notion + ANALYTICS FORM links recorded, RULES body read still owed (text fetch returned header only). GATE CLEARED 2026-10-29 12:34 IST: RULES doc read in full (live browser). Geo goal 50% US (stated as goal, not a hard gate); min 7s, vertical, Parkerr branding, personal-style page, 30-day live; no view-unlock threshold and no audience-size requirement stated anywhere (working figure 1,000 gross views from $0.50/1K x $0.50 min); no-repost/near-duplicate ban; must-follow for payout (IG/TT): @real_parkerr/@parkerrtv, @cliphausinc, @peter.sint/@petersint, @jamesfettr/@jamespfetter; creator assets: Twitch twitch.tv/realparkerr, YT @ParkerrLive, TT @parkerrtv, IG @real_parkerr \u2014 Part B identity CONFIRMED (PARKERRYT = Parkerr's handle family). Stamp asset downloaded: whop-clipping/ripvault/assets/parkerr-stamp.png (PNG 2172x724 RGBA, 384,696B, sha to be logged; signed Notion URL was expiry-limited, hence local copy). Status flipped assigned-provisional -> assigned. [2026-11-02 Main reconciliation: budget_left + budget_left_usd restored to the 2026-10-29 signed-in capture $1,749/$2,491; the 1906 (Oct 25 vetting) and 1673.6 (later public refresh) figures are superseded \u2014 signed-in governs. Future public reads record under budget_left_public_usd via the 2026-11-02 guard.]",
+   "budget_left_usd": 1749,
+   "status_asof": "2026-10-29 12:31 IST (signed-in)",
+   "budget_left_public_usd": 0.0,
+   "budget_public_asof": "2026-12-09"
+  },
+  "fortnite-money-roll": {
+   "name": "+1 Money Roll To Get Rich [Fortnite Map]",
+   "id": "f86433d8-c897-4e6e-8fa8-bc373d31eae3",
+   "agency": "BloxClips",
+   "status": "not-accepting",
+   "assigned": [],
+   "tier": "B",
+   "yt_rate": 1.0,
+   "yt_min": 1.0,
+   "yt_max": 200.0,
+   "budget_left": 251,
+   "budget_total": 3000,
+   "notes": "VETTED 2026-10-25 Part A. YT $1/1K min $1 -> 1111 net Tier B. Budget $575 left, 213 creators (crowded), accepting, no gates visible, 6 creator reqs + 1 file hidden. VERDICT: PARK - thin budget + crowded; gaming lane fits but priority low. [Public re-check 2026-10-26 (NOT joined): accepting, $1/1K min $1 max $200, budget $467/$3,000 (down from $524), 216 creators (up from 213). Brief: Fortnite content showcasing the map, provided footage or own gameplay, highlight progression, direct viewers to play via Island Code (code NOT public). 6 creator reqs + 1 reference file LOCKED behind join \u2014 gates unknown. Verdict stands: PARK.] [JOINED 2026-10-26 (join-only, no production): Joined badge verified, still accepting. $1/1K min $1 max $200, budget $466/$3,000, 216 creators. 6 creator reqs are soft skills only (Fortnite-focused content, engaging short-form, showcase/explain gameplay, strong editing/hooks, progression fun, provided-or-own footage) \u2014 NO age/follower/geo gate. HARD ACCOUNT GATE in brief/guide: ONLY Fortnite-based English accounts; do NOT upload from Roblox or ForgeGUI accounts. CTA must show Island Code 3694-1078-5324 + provided Island image on screen. Footage: Drive folders (main 1we4TNL1DxdsBgZyFw1moTZJilLaJ7kGz + backup 1V6XGa1MXGU6CY0Y8_xSCOT4b4i229q0L, 18 clips + 000_IMAGE) owned by Kayton Silver; guide doc 12pCY4f99mU23SDTE4DKJqFZHjclAZXCXNzMiJ0WhIp4; example upload wYO3mbUgpGY; Discord join marked (Requirement) discord.gg/SGf2ADYjb8. No AI thumbnails; no paid promos. VERDICT: joined but UNROUTED \u2014 PixelPlays/LootLocker are Warhammer-general, NOT Fortnite-based, so they do not satisfy the account gate. Needs a dedicated Fortnite-focused channel (Bishal sign-in click) or stays parked.] [Bishal decision 2026-10-26 14:46: create a dedicated Fortnite channel for this campaign. Channel creation is Studio/web-UI only (YouTube Data API cannot create channels) \u2014 needs his Google sign-in click. Once created: authorize via oauth_connect.py (force-ssl), add channel to map + render, route fortnite-money-roll to it, then cut first batch from provided Drive footage with Island Code 3694-1078-5324 + Island image CTA.] [2026-10-26: Bishal ordered dedicated channel; Fortnite Money Roll Clips created in Studio (UC-l_p-r9QOFxt7YkVWNC4ZQ, @FortniteMoneyRollClips, under your-email@example.com); routed here. Discord JOINED 2026-10-26 15:43 IST by Bishal himself (BloxClips server, verified in browser: #welcome channel, welcome messages 15:43/15:44 IST).] | ROTATED OUT 2026-10-29 16:25 (Main, signed-in verified): $2,749/$3,000 spent, $251 remaining = 8.4%, BELOW the 10% ($300) rotation trigger. Status Joined\u00b7Almost full, still accepting with 'may fill before your clip is reviewed' warning \u2014 but rotation rule stops cuts: budget too thin to pay out new clips reliably. Today's 2 Pending Fortnite clips (Bq_B90JWEdI, pPTEArc5byc) stand as submitted; payout at risk if budget fills before review. Channel unbound; replacement scout dispatched to Researcher (no same-lane queued replacement on file; pool thin). [Budget checker 2026-12-09 21:12 IST: remaining=$2.95, accepting=False, paused=True \u2192 status rotated-out\u2192not-accepting.]",
+   "budget_left_usd": 2.95,
+   "rate": "$1.00/1K",
+   "budget_last_verified_ist": "2026-10-29 16:25",
+   "status_asof": "2026-12-09"
+  },
+  "strade-base": {
+   "name": "Strade Base Clipping",
+   "id": "d2e9cbaa-0359-4ff7-bb9f-63d8c5a43634",
+   "agency": "Digital E-Clipz",
+   "status": "vetted",
+   "assigned": [],
+   "tier": "B",
+   "yt_rate": 1.2,
+   "yt_min": 1.2,
+   "yt_max": 250.0,
+   "budget_left": 744,
+   "budget_total": 1421,
+   "notes": "VETTED 2026-10-25 Part A. YT $1.20/1K min $1.20 -> 1111 net Tier B. Budget $744 left, 20 creators, accepting, no gates visible, 3 rules + 1 req + 4 files hidden. Music-shares investing platform. VERDICT: PARK - no clean lane; only possible home is stretching Founder Codex make-money lane to investing platforms (Bishal call).",
+   "budget_left_usd": 744.28
+  },
+  "todd-v": {
+   "name": "Todd V | Clipping Campaign",
+   "id": "ec401017-8429-4b41-ab66-2f74be401c16",
+   "agency": "Clipperazzi",
+   "status": "dead",
+   "assigned": [],
+   "tier": "B",
+   "yt_rate": 1.0,
+   "yt_min": 1.0,
+   "yt_max": 200.0,
+   "budget_left": 1292,
+   "budget_total": 1700,
+   "notes": "VETTED 2026-10-25 Part A. YT $1/1K min $1 -> 1111 net Tier B. Budget $1292 left, 28 creators, accepting, no gates visible, 1 rule + 1 file hidden. Framed as audition for a private retainer campaign. VERDICT: PARK - no lane fit + audition framing. [Budget checker 2026-12-09 21:12 IST: remaining=$0.0, accepting=False, paused=True \u2192 status vetted\u2192dead.]",
+   "budget_left_usd": 0.0,
+   "status_asof": "2026-12-09"
+  },
+  "tdctrades": {
+   "name": "TDCTrades Finsihed Edits",
+   "id": "2e20e031-5a2e-49bc-a07b-176419319610",
+   "agency": "STRATFORGE",
+   "status": "dead",
+   "assigned": [],
+   "tier": "B",
+   "yt_rate": 1.0,
+   "yt_min": 1.0,
+   "yt_max": 100.0,
+   "budget_left": 513,
+   "budget_total": 1000,
+   "notes": "VETTED 2026-10-25 Part A. YT $1/1K min $1 -> 1111 net Tier B. Budget $513 left, 46 creators, accepting. Model: upload Drive-folder finished edits UNCHANGED to TT+IG+YT. VERDICT: PASS - unchanged-upload model forbids hook-first edits and added value; conflicts with transformative-edit bar + YouTube original-content rules. [Budget checker 2026-10-28 04:42 IST: remaining=$3.28, accepting=False, paused=True \u2192 status vetted\u2192not-accepting.] [Budget checker 2026-12-09 21:12 IST: remaining=$0.0, accepting=False, paused=True \u2192 status not-accepting\u2192dead.]",
+   "budget_left_usd": 0.0,
+   "status_asof": "2026-12-09"
+  },
+  "roblox-content-rewards": {
+   "name": "Roblox Content Rewards - Make Shorts, Get Paid Fast!",
+   "id": "5e5be7d5-2a2e-4bf1-b017-5e5d956ec269",
+   "agency": "GSN Clips",
+   "status": "vetted",
+   "assigned": [],
+   "tier": "B",
+   "yt_rate": 1.0,
+   "yt_min": 1.0,
+   "yt_max": 100.0,
+   "budget_left": 565,
+   "budget_total": 2000,
+   "notes": "VETTED 2026-10-25 Part A. YT $1/1K min $1 -> 1111 net Tier B. Budget $565 left, 495 creators (very crowded), accepting. Model: merge 3 provided clips. VERDICT: PASS - template assembly banned by standing orders + crowded + thin.",
+   "budget_left_usd": 393.12
+  },
+  "async-ai-editor": {
+   "name": "Edit videos by texting AI - Async",
+   "id": "5bd277f9-76cf-49c7-bdcc-16cdbaffe03d",
+   "agency": "Async",
+   "status": "vetted",
+   "assigned": [],
+   "tier": "C",
+   "yt_rate": 1.0,
+   "yt_min": 5.0,
+   "yt_max": 300.0,
+   "budget_left": 1500,
+   "budget_total": 1500,
+   "notes": "VETTED 2026-10-25 Part A. YT $1/1K min $5 -> 5556 net Tier C. Budget untouched $1500, 0 creators, accepting. Rules: film yourself editing, face on camera, Async UI visible, say Async in first 3s, Tier-1 audiences only. VERDICT: PASS - face-on-camera breaks faceless format + Tier C unlock + T1-only gate.",
+   "budget_left_usd": 1500.0
+  },
+  "chris-heyn": {
+   "name": "The Chris Heyn Show Clipping",
+   "id": "19859ab5-057c-4cff-847c-93155c896827",
+   "agency": "Chris Heyn Jr. Clipping",
+   "status": "live",
+   "assigned": [],
+   "tier": "C",
+   "yt_rate": 1.5,
+   "yt_min": 3.0,
+   "yt_max": 300.0,
+   "budget_left": 1973,
+   "budget_total": 2500,
+   "notes": "VETTED 2026-10-25 Parts A-C (full brief VISIBLE pre-join, rare). YT $1.50/1K min $3 -> 2222 net Tier C. Budget $1973 left, 54 creators, accepting, Apply button (application, not instant join). Brief: aesthetic old-money/luxury/rap/culture edits, cut on beat, dark hazy grade, vintage ads/VHS textures; BANS meme edits incl. zoom punches; same video on TT+IG+YT; REQUIRED tags #chrisheynjr + platform handles; dedicated clip page expected; existing pages OK only if aesthetic/luxury/rap/culture (NOT sports/gaming/meme/another creator). Top clippers $149.88/$123.69/$26.88; 385.2K views. VERDICT: PARK - Tier C + edit-standard conflict (brief bans zoom punches, our standard requires punch-in zooms) + dedicated-page term + Apply gate. Podcast lane (TrendSnip) fits on paper but brief conflicts block it. [Budget checker 2026-10-28 22:42 IST: remaining=$1965.02, accepting=False, paused=True \u2192 status vetted\u2192not-accepting.] [Budget checker 2026-10-30 10:42 IST: remaining=$1960.37, accepting=True, paused=False \u2192 status not-accepting\u2192live.]",
+   "budget_left_usd": 591.6,
+   "status_asof": "2026-10-30"
+  },
+  "team-minogue": {
+   "name": "Clip for Team Minogue!",
+   "id": "210e40be-92ca-4b3a-912f-231944511254",
+   "agency": "Minogue For MA",
+   "status": "vetted",
+   "assigned": [],
+   "tier": "B",
+   "yt_rate": 1.5,
+   "yt_min": 1.5,
+   "yt_max": 150.0,
+   "budget_left": 1837,
+   "budget_total": 4000,
+   "notes": "VETTED 2026-10-25 Part A. YT $1.50/1K min $1.50 -> 1111 net Tier B. Budget $1837 left, 70 creators, accepting, no gates visible, 2 reqs + 3 files hidden. Political campaign (Mike Minogue for Governor of Massachusetts). VERDICT: PARK - no politics lane; US-politics lane decision is Bishal\u2019s.",
+   "budget_left_usd": 1380.06
+  },
+  "g2g": {
+   "name": "G2G Channel Clipping Campaign",
+   "id": "bb11120c-865b-4d12-911f-aec4e701767c",
+   "agency": "G2G Clippers",
+   "status": "assigned",
+   "assigned": [
+    "cliparena"
+   ],
+   "tier": "B",
+   "yt_rate": 1.5,
+   "yt_min": 2.5,
+   "yt_max": 15.0,
+   "budget_left": 822.39,
+   "budget_total": 1000,
+   "notes": "VETTED 2026-10-25 Part A (section deep-check batch 1). YT $1.50/1K min $2.50 -> 1852 net Tier B. Budget $827 left, 29 creators, accepting, no gates visible, 2 rules + 1 file hidden. Sports streamer highlights, TT+YT only. Max payout $15/clip (binds only above ~11K views - non-binding at our scale). VERDICT: ROUTE CANDIDATE to ClipArena sports lane pending join-gated rules. ClipArena currently idle awaiting Arena Club footage - G2G could be its live campaign. | GATE CLEARED 2026-10-29 15:01 (signed-in capture, Main browser task): status Joined + accepting (Submit active), $178 spent/$1,000 ($822 remaining, detail page governs over $177 profile-card figure). Rules captured: pin first comment 'Watch Live @TheG2GChannel'; bio link https://www.youtube.com/@TheG2GChannel; tag G2G main account; #g2g in caption; G2G Twitch link in description; min 10s. NO geo requirement, NO Don'ts section, NO watermark rule stated. Reference materials = Drive folder 'G2G Clippers / Editors' https://drive.google.com/drive/folders/1Z9nNLiWrMzQ4nDP2hPet1I4xDmFC__tc (5 sports livestream mp4s 5.75-7.26GB + G2G SPIN VIDEO INTRO.mov 2.1MB; no brief PDF in folder). Category Sports, 35 clippers, 213.5K approved views. Tier B holds (net 1852 views to $2.50 min). Assignment CONFIRMED (Bishal approved G2G as ClipArena live route 2026-10-28; rules do not break the sports/G2G lane). Remaining before first cut: Part E geometry + Part H viral assessment on Drive footage; ClipArena bio G2G link owed at first ship. | FOOTAGE ASSESSMENT 2026-10-29 17:15 (Knicks stream, Drive preview): Part E NOT CROPPABLE as straight crop (2 hosts left/right thirds, small background TV illegible in 9:16); narrow path only = per-speaker reframe or single-host moments (~1:48:26). Part H samples LOW-MEDIUM, talking heads, no hook-grade moment found in start/early/middle/late samples (not a full watch). Production NOT cleared; moment hunt dispatched for single-host + high-energy segments. | MOMENT HUNT 2026-10-29 17:45 (Knicks stream scrub): solo intro FOUND 2:09-3:58 (D-Shields alone, centered, crop YES, medium energy) + backup 5:53-7:13 (low-medium); NO high-energy moment anywhere checked; final ~10min unchecked. MAIN DECISION: first-cut test authorized from 2:09-3:58 ONLY; Cutter dispatched 17:45 (single V3 clip, no upload until Metadata+QC+Main review). 5:53 backup held; 2:06:25 reframe deferred. | SUBMITTED 2026-10-29 22:09: first G2G clip GAc-ku4gZ5M Pending (2c34d768), $822.39 left; pinned comment posted but NOT pinned (Studio advanced-features verification owed, channel-owner step).",
+   "budget_left_usd": 819.49,
+   "budget_last_verified_ist": "2026-10-29 22:09",
+   "status_asof": "2026-10-31 00:18 IST (submit-time live read)",
+   "budget_left_public_usd": 672.95,
+   "budget_public_asof": "2026-12-14"
+  },
+  "customuse": {
+   "name": "Customuse",
+   "id": "628310d1-3a5f-4fe2-b096-4e7eee7af03e",
+   "agency": "Customuse Creators",
+   "status": "dead",
+   "assigned": [],
+   "tier": "A (boundary, YT)",
+   "yt_rate": 0.5,
+   "yt_min": 0.5,
+   "yt_max": 1200.0,
+   "budget_left": 2075,
+   "budget_total": 3125,
+   "notes": "VETTED 2026-10-25 Part A. YT $0.50/1K min $0.50 -> 1111 net Tier A boundary (TT/IG $1.00/1K; description says $1.00 but YT card says $0.50 - discrepancy). Budget $2075 left, 57 creators, accepting, no category shown, no gates visible, 1 rule + 4 files hidden. VERDICT: PARK - topic unknown (no category); routing impossible until join reveals what it is. [Budget checker 2026-12-13 16:42 IST: remaining=$0.0, accepting=False, paused=True \u2192 status vetted\u2192dead.]",
+   "budget_left_usd": 0.0,
+   "status_asof": "2026-12-13"
+  },
+  "atc-app": {
+   "name": "ATC App Clipping 2.0",
+   "id": "a7c23f43-86c9-4c48-ba4c-171a95ea2fff",
+   "agency": "Clip Farm",
+   "status": "dead",
+   "assigned": [],
+   "tier": "B",
+   "yt_rate": 1.0,
+   "yt_min": 1.0,
+   "yt_max": 300.0,
+   "budget_left": 6031,
+   "budget_total": 8000,
+   "notes": "VETTED 2026-10-25 Part A. YT $1/1K min $1 -> 1111 net Tier B. Budget $6031 left (largest in section), 20 creators, accepting, no gates visible, 1 rule + 2 files hidden. Live air-traffic-control moments; brief says build a DEDICATED ATC page, post daily. VERDICT: PARK - no aviation lane + dedicated-page term (needs a new dedicated channel - Bishal call). [Budget checker 2026-12-09 21:12 IST: remaining=$0.0, accepting=False, paused=True \u2192 status vetted\u2192dead.]",
+   "budget_left_usd": 0.0,
+   "status_asof": "2026-12-09"
+  },
+  "maven-ugc": {
+   "name": "Maven UGC",
+   "id": "b5d20b02-babf-4598-98cc-30e64ee015ce",
+   "agency": "Dumb Money Hunter (Maven)",
+   "status": "vetted",
+   "assigned": [],
+   "tier": "A",
+   "yt_rate": 5.0,
+   "yt_min": 2.0,
+   "yt_max": 150.0,
+   "budget_left": 1547,
+   "budget_total": 3000,
+   "notes": "VETTED 2026-10-25 Part A. YT $5/1K min $2 -> 444 net Tier A (lowest unlock in section). Budget $1547 left, 26 creators, accepting, Apply button. BUT model = original SPOKEN talking-head UGC about Maven (no reaction/text-only/reused, min 20s, proper branding). Top clippers $423.65/$201.57/$158.15, avg $4.92 - payouts proven. VERDICT: PASS for the faceless clipping fleet - format break (requires a person talking on camera, not clipping). Note: best-paying door in the section IF Bishal ever wants to do talking-head UGC himself - not a fleet campaign.",
+   "budget_left_usd": 862.37
+  },
+  "arrafund": {
+   "name": "ArraFund [Logo Campaign]",
+   "id": "5412df6c-500c-497a-b89e-03f0ca7e70e2",
+   "agency": "Clip It Fast",
+   "status": "dead",
+   "assigned": [],
+   "tier": "B",
+   "yt_rate": 1.0,
+   "yt_min": 1.0,
+   "yt_max": 150.0,
+   "budget_left": 1350,
+   "budget_total": 1713,
+   "notes": "VETTED 2026-10-25 Part A. YT $1/1K min $1 -> 1111 net Tier B. Budget $1350 left, 10 creators (lowest competition in batch), accepting, no gates visible, 4 rules + 1 req + 1 file hidden. Content: leaders discussing AI risks/jobs impact, edited from streams/news/podcasts. VERDICT: PARK - no clean lane (AI/tech-news fits no Whop lane). [Budget checker 2026-12-09 21:12 IST: remaining=$0.0, accepting=False, paused=True \u2192 status vetted\u2192dead.]",
+   "budget_left_usd": 0.0,
+   "status_asof": "2026-12-09"
+  },
+  "higgsfield-20vc": {
+   "actual_submitted_on": [],
+   "assigned": [
+    "trendsnip"
+   ],
+   "budget_left_usd": 2020.51,
+   "id": "1ccf8238-ca36-4ff3-a6d1-76956d865ada",
+   "name": "Higgsfield 20VC Clipping",
+   "notes": "JOINED 2026-10-29 05:20 IST via Pull A (browser-verified Joined + Submit clip). Clip Farm agency. YT $1/1K min $1 max $350 Tier B unlock 1112. Rules: watermark REQUIRED whole clip big/readable; 30-60s; English captions + on-screen hook; tags YT @HiggsfieldAI + @20VC, IG @higgsfield.ai + @20vchq; 40%+ T1 (US/UK/CA/AUS); 0.20% engagement; keep post 30 days; likes visible; ONLY provided footage (WeTransfer); never change Alex's words; demographics submission after min payout hit. AUDIO_MODE unstated - do not assume music allowed/banned.",
+   "rate": "$1/1K",
+   "status": "live",
+   "status_asof": "2026-10-29",
+   "tier": "B"
+  },
+  "iced-coffee-hour-greg-lav": {
+   "actual_submitted_on": [],
+   "assigned": [
+    "trendsnip"
+   ],
+   "budget_left_usd": 58.18,
+   "id": "a6e3a983-c8c7-4c4f-ac48-22022b391562",
+   "name": "The Iced Coffee Hour Podcast x Greg Lav",
+   "notes": "JOINED 2026-10-29 05:20 IST via Pull A (browser-verified Joined + Submit clip). Clip Strategy agency. YT $0.75/1K min $1.50 max $300 Tier C unlock 2223. Rules: 15s+; English captions + on-screen hook; tags YT @GregLaVecchia + @theicedcoffeehour, IG @greglav + @theicedcoffeehour; audience T1 rule CONFLICTS 30% (Quick Facts/Rules) vs 40% (Audience section) - assume stricter 40%; 0.25% engagement; keep post 30 days; likes visible; watermark none; ONLY provided footage (YT episode source); demographics submission after min payout hit. OPEN FLAG: campaign-page brief says 'original B-roll (no AI slop)' but Requirements doc has zero B-roll mentions - resolve before producing. AUDIO_MODE unstated. Source discrepancy: campaign file source is YT 5pk8HLcAAT0; queue dossier listed w8C-zAZoqOg + Roxs6HZRFH8 - verify episode match, campaign file governs. [Budget checker 2026-12-09 21:12 IST: remaining=$58.18, accepting=False, paused=True \u2192 status live\u2192not-accepting.]",
+   "rate": "$0.75/1K",
+   "status": "not-accepting",
+   "status_asof": "2026-12-09",
+   "tier": "C"
+  },
+  "hoodrich-clipping": {
+   "name": "Hoodrich Clipping",
+   "id": null,
+   "agency": "Hype Media",
+   "status": "joined",
+   "assigned": [],
+   "tier": "B",
+   "yt_rate": 1.0,
+   "yt_min": 1.0,
+   "yt_max": 100.0,
+   "budget_left": 4978,
+   "budget_left_usd": 4978,
+   "budget_total": 5000,
+   "budget_last_verified_ist": "2026-10-29 22:49",
+   "status_asof": "2026-10-29",
+   "notes": "JOIN-TO-VERIFY 2026-10-29 22:49 (Main): joined ONLY to read gated files \u2014 NOT routed, NOT queued, no cuts/uploads/submits. Terms $1/1K min $1 max $100, budget $4,978/$5,000, 6 creators, 20.5K views across approved clips. Identity evidence: Kick kick.com/fullyhoodrich (overlay) + YT @hoodrichcredit + IG @hoodrichcredit/@fullyhoodrich \u2014 handles align, credit/funding/business niche; sources = 3 Drive full streams (Aug 1 car meet 6.59GB, Aug 31 Credit Talk x Rob 6.37GB, Sep 5 Vlog x BR 8.56GB) + YT channel; NO individual video IDs, geometry UNINSPECTED. Guide page rules BLOCK Founder Codex routing: page name must include Hoodrich; account DEDICATED exclusively to Hoodrich content; pfp must show Hoodrich; bio link https://www.instagram.com/hoodrichcredit/; tag @fullyhoodrich first caption line; KICK watermark fitted 1:1 (format conflict with 9:16 Shorts); accounts must reach 60%+ US audience (UNPROVEN for every fleet channel). Music allowed if not overpowering original audio. ID not displayed on page \u2014 capture owed. E/H re-vet dispatched to Researcher 22:50; even on ROUTE, path is a NEW dedicated channel (auto-creation rule, brief requires dedicated page) + warm-up + US proof, NOT Founder Codex."
+  },
+  "kanine": {
+   "name": "KANINE CLIPPING CAMPAIGN",
+   "id": "8a664a1a-5852-469d-b179-f294fad20799",
+   "agency": "Clipr Agency",
+   "rate": "$2.50/1K",
+   "min_payout_usd": 2.5,
+   "max_payout_usd": 150.0,
+   "views_to_unlock": 1112,
+   "tier": "B",
+   "status": "joined",
+   "status_asof": "2026-11-01 11:42 IST (signed-in join); public reads $441.82 (16:42) / $415.51 (22:42) / $414.84 (00:14) / $414.15 (04:42) do not govern",
+   "budget_left_usd": 562.35,
+   "assigned": [
+    "kaninesets"
+   ],
+   "notes": "JOINED 2026-11-01 11:42 IST (Main join-to-verify; no cut/upload/submit). Live: $438/$1,000 spent, $562 left; $2.50/1K min $2.50 max $150 all platforms; 165 creators; accepting. Requirements: ONLY official-folder footage; DEDICATED page to Kanine required; @kanineuk tag every post; 30-day live; 0.20% engagement; likes visible; English only; FTC compliant (no wording specified); Tier 1-2 audience gate (30%+ Tier 3 = removal); no AI content; no non-Kanine backing music; no hidden location; profile picture required. Footage reality: NO Drive folder inventory \u2014 the doc's 'Content folder' is a SINGLE YouTube link (Kanine Summer Essentials Vol.8, Kanine channel). Part E PENDING (Researcher frame inspection of the set video); dedicated-page interpretation for ClipCrave OPEN (ClipCrave is a bass-lane page, not Kanine-dedicated). NOT routed until Part E verdict. ZEDS rotation pending this verdict. ROUTE 2026-11-01 ~11:47 IST (Researcher verdict, verified from Researcher message + 8 inspect frames on disk): Part E PASS on 'Kanine Summer Essentials Vol.8' (croppable DJ-performance moments; NO crowd/festival footage in the video; SOURCE_ONLY audio, no factory bed); dedicated-page ruling: ClipCrave does NOT satisfy 'You NEED a Dedicated page to Kanine' \u2014 Kanine routes to a NEW Kanine-dedicated channel (Main auto-creation + warm-up before first upload). ClipCrave left without a route; needs a separate bass-genre replacement hunt. Public checker 2026-11-01 16:42 read $441.82 left \u2014 signed-in figure $562.35 (join, 11:42) restored per signed-in-governs rule; fresh signed-in re-verify owed before first Kanine production (no channel exists yet, no urgency). | CHANNEL CREATED 2026-11-02 11:50-12:07 IST: Kanine Sets @KanineSets UCxnKikIGcKvHq7x2UZbA9Jg (Jade Henry), Whop Connected. Assigned [kaninesets], status stays joined (NOT live production) until icon + yt_upload.py OAuth + Warm-Up + fresh signed-in budget re-verify all clear. No upload/submit made at creation.",
+   "budget_left_public_usd": 0.0,
+   "budget_public_asof": "2026-12-09"
+  }
+ },
+ "channels": {
+  "cliparena": {
+   "campaigns": [
+    "g2g"
+   ],
+   "channel_id": "UCcQhLwDz4aFReR8cDBg97uQ",
+   "lane": "gaming/G2G",
+   "name": "ClipArena",
+   "warmup_cap_per_day": 3,
+   "note": "2026-10-28 Bishal approval: G2G assigned as ClipArena live route (sports/cards lane). Arena Club dead $0 removed from live route. PROVISIONAL: hidden rules (2 rules + 1 file) must be captured signed-in and signed-in joined state verified before first cut; if they break lane fit, assignment lapses. HOTFIX 2026-10-28: warm-up seed locked to gaming/G2G; sports/cards warm-up session (2026-10-28 03:06) is historical only, not the seed profile. | GATE CLEARED 2026-10-29 15:01: G2G signed-in verification complete (Joined + accepting, rules + Drive folder captured) \u2014 assignment confirmed, no lapse. Next: Part E/H footage assessment, then first cut. Bio G2G link VERIFIED 2026-10-29 ~20:20 IST (Studio + public About read-back): description + Links entry \"G2G\" both carry https://www.youtube.com/@TheG2GChannel; original 3 lines unchanged.",
+   "warmup_seed_profile": "gaming/G2G ONLY \u2014 sports/cards seed profile RETIRED 2026-10-28 hotfix (resolves sports/cards lane conflict; G2G is the live route)"
+  },
+  "clipcrave": {
+   "campaigns": [],
+   "channel_id": "UC1S0WVdb8QK_l-Ca0NAptrg",
+   "lane": "music (bass/dubstep dedicated fan page)",
+   "name": "ClipCrave",
+   "warmup_cap_per_day": 3,
+   "note": "2026-10-28 Bishal approval: ZEDS DEAD assigned CONDITIONALLY \u2014 ClipCrave repositioned as a dedicated bass music/dubstep fan page per the campaign page term. Hidden requirements docx must be read signed-in before first cut; test-only leg (budget $364 across 652 creators). If repositioning/docx fails, ZEDS is disqualified for ClipCrave. UPDATE 2026-10-30: requirements doc read signed-in (condition 2 cleared); production still gated on official-folder footage staging + fresh bass-page/24h warm-up verification \u2014 no cuts today."
+  },
+  "cliphustle": {
+   "campaigns": [
+    "boxabl-official"
+   ],
+   "channel_id": "UCR1XKhTMUH3VbX1O9bt-Mzw",
+   "lane": "housing/building",
+   "name": "ClipHustle",
+   "warmup_cap_per_day": 3
+  },
+  "founder-codex": {
+   "campaigns": [
+    "kyle-kirshner"
+   ],
+   "channel_id": "UCIymj4XP5SYenXgmn2gs3Ow",
+   "lane": "make-money",
+   "name": "Founder Codex",
+   "warmup_cap_per_day": 3
+  },
+  "ledgerlens": {
+   "campaigns": [],
+   "channel_id": "UCaY1IyHrE_9A-4JugDPFDsA",
+   "lane": "health/peptides",
+   "name": "LedgerLens",
+   "warmup_cap_per_day": 3
+  },
+  "lootlocker": {
+   "campaigns": [],
+   "channel_id": "UCPACZPlsXB3lwyxl8nP9s-w",
+   "lane": "gaming-roblox-forgegui",
+   "name": "ForgeGUI Clips",
+   "note": "Rebrand partial 2026-10-27: F-mark icon live + 5 Oct-20 Warhammer videos privated (verified \"5 of 5 updated\"); handle STILL @LootLocker-g4m \u2014 @ForgeGUIClips and @ForgeGUI both taken, Bishal to pick (YouTube suggested @ForgeGUIClips-m4c). 3 Oct-26 ForgeGUI clips stay public.",
+   "warmup_cap_per_day": 3,
+   "handle": "@ForgeGUIClips-m4c",
+   "notes": " | HANDLE DECISION (Main, 2026-10-29): @ForgeGUIClips \u2014 picked by Main under autonomous rebrand authority, following the Blind Box Hunt pattern. Studio handle change NOT yet executed (sequenced after a ForgeGUI-lane campaign binds; icon asset + old-video disposition still owed for a full rebrand, never partial again). GATE: Scrub or Die sent to Researcher for full-gate vetting 2026-10-29 \u2014 Main auto-joins on ROUTE, no Bishal pick. | BIND 2026-10-29 22:25: Scrub or Die bound as live route; Studio handle task dispatched (try @ForgeGUIClips, fallback @ForgeGUIClips-m4c). | HANDLE LANDED 2026-10-29 22:32 (Studio task, verified twice): @ForgeGUIClips tried first \u2014 confirmed unavailable (YT also suggested @ForgeGUIClips-w5v, not used); fallback @ForgeGUIClips-m4c published. Studio read-back + public page both show @ForgeGUIClips-m4c, name ForgeGUI Clips, 6 videos listed. Nothing else changed (name, description, icon, videos untouched). OBSERVATION: public page lists 6 videos vs the note's 3 public ForgeGUI clips \u2014 old-video disposition for the full rebrand still owed; count to reconcile then."
+  },
+  "mindbloom": {
+   "campaigns": [
+    "bryan-loritts-x-oceans"
+   ],
+   "channel_id": "UCUvrMqkaR2CBrzFldJbJ_9g",
+   "lane": "faith/self-growth",
+   "name": "MindBloom",
+   "warmup_cap_per_day": 3,
+   "note": "Unparked 2026-10-29 under Full Daily Autopilot (2026-10-28 21:04 order): cap 3/day once warm, upload-caps.json daily_max 3, min_spacing_min 120, slot arming at 125 min. Warm-up Round 2 session in progress 2026-10-29 00:48 IST; first upload only after warm status confirmed, not on this edit alone.",
+   "warm_status": "WARM",
+   "warm_confirmed_ist": "2026-10-29 13:15",
+   "warm_confirmed_by": "Main (evidence review)",
+   "warm_evidence": "Round 1 2026-10-27 22:08-22:33 IST: 5 in-lane watches (Bryan x3, Manson x2), 3 likes, Manson subscribe. Round 2 session 1 2026-10-29 00:21-00:48 IST: VALID - 5 full originals (4 Summit Church Bryan sermons + 1 Manson original), 4 genuine likes, zero sibling-title overlap, lane MATCHED to both mapped campaigns. Channel active: MindBoom @MindBoom-w7v, 12 videos, daily self-growth Shorts, oceans.com in bio (Bryan bio requirement met). Autoplay-start defect in Round 2 session caught + excluded, verdict still VALID. Caveat: 12 pre-lane Jacob/hormone clips at 0 lifetime views are off-lane history, not a faith-lane signal. First faith-lane upload permitted; cap 3/day, 120-min guard, 125-min submit pacing apply."
+  },
+  "motivewave": {
+   "campaigns": [],
+   "channel_id": "UC7oJuVy5P76GGvDKn9W3Nqg",
+   "lane": "blind-box/toy-hunt",
+   "name": "Blind Box Hunt",
+   "warmup_cap_per_day": 3,
+   "note": "Rebrand complete 2026-10-27: name Blind Box Hunt, handle @BlindBoxHunt verified, icon (purple mystery box, white ?) verified after reload, 42 pre-rebrand videos privated, 2 Mr. Pa videos left Public, nothing deleted. Final verification sweep (remaining video IDs, non-Shorts check) still owed.",
+   "handle": "@BlindBoxHunt"
+  },
+  "pixelplays": {
+   "campaigns": [
+    "bucket-golf",
+    "don-benitez-raids"
+   ],
+   "channel_id": "UC0c-KeITm4FA0ELBoBV76nQ",
+   "lane": "gaming",
+   "name": "PixelPlays",
+   "warmup_cap_per_day": 3,
+   "aliases": [
+    "pixelpay",
+    "@pixelplassss"
+   ],
+   "display_name_note": "YouTube displays this channel as 'pixelpay' (@pixelplassss); map name PixelPlays retained, ID UC0c-KeITm4FA0ELBoBV76nQ is canonical. Alias recorded 2026-10-28 hotfix."
+  },
+  "repcircuit": {
+   "campaigns": [
+    "gym-molly"
+   ],
+   "channel_id": "UCbcCBJeBbaWtOluZRQ7AxrA",
+   "lane": "self-improvement",
+   "name": "Reuben Geimah Clips",
+   "warmup_cap_per_day": 3,
+   "handle": "@ReubenGeimahClips-g9k",
+   "note": "Full rebrand complete 2026-10-27: name + handle (@ReubenGeimahClips-g9k, ex-@RepCircuit) + Reuben avatar icon + old-video disposition verified (no pre-Oct-26 non-Reuben videos exist; 6 Reuben Shorts public)."
+  },
+  "ripvault": {
+   "campaigns": [
+    "parkerryt"
+   ],
+   "channel_id": "UCkRpTx1wJ767vZrkloUW4tQ",
+   "lane": "gaming (streamer highlights)",
+   "name": "RipVault",
+   "warmup_cap_per_day": 3,
+   "note": "GATE CLEARED 2026-10-29 12:31/12:34 (Main, signed-in verified): PARKERRYT joined + accepting, agency ClipHaus Verified, YT $0.50/1K min $0.50 max $150, $1,749 remaining. Part B identity confirmed (Parkerr handle family). Stamp asset on disk (ripvault/assets/parkerr-stamp.png). FOOTAGE OWED: no licensed PARKERRYT source staged yet (ripvault/source/ absent as of 2026-10-29 run) \u2014 production starts on staging, not on gate. CLASH x HOH stays not-accepting, not RipVault route."
+  },
+  "seedthoughts": {
+   "campaigns": [
+    "bryan-loritts-x-oceans",
+    "bobby-chandler-x-oceans"
+   ],
+   "channel_id": "UCa7XlHYstlleNq8M0AieIHA",
+   "lane": "faith sermons",
+   "name": "SeedThoughts",
+   "warmup_cap_per_day": 3
+  },
+  "seersays": {
+   "campaigns": [
+    "bobby-chandler-x-oceans",
+    "bryan-loritts-x-oceans"
+   ],
+   "channel_id": "UC3itvcX6AjIhrw1KB25_ECg",
+   "lane": "faith sermons",
+   "name": "SeerSays",
+   "warmup_cap_per_day": 3,
+   "warmup_seed_rule": "Round 2+ sessions must NOT repeat SeedThoughts Round 1 titles (Bobby 'Give your hurt over to God', Bryan 'When Someone Is Hurting, Listen With Patience', Tony Evans 'Faith Means Following God Without All the Details', Oceans Shorts already seen in MindBloom). Widen with new faith-sermon creators/titles; sibling-title overlap check mandatory before session. Rule added 2026-10-28 hotfix."
+  },
+  "trendsnip": {
+   "campaigns": [
+    "2-bears-1-cave",
+    "bilf-podcast",
+    "its-personal-podcast",
+    "higgsfield-20vc",
+    "iced-coffee-hour-greg-lav"
+   ],
+   "channel_id": "UCKH0lOphhN9ZXgMA7rTHAGw",
+   "lane": "podcasts",
+   "name": "TrendSnip",
+   "warmup_cap_per_day": 3
+  },
+  "fortnite-money-roll-clips": {
+   "channel_id": "UC-l_p-r9QOFxt7YkVWNC4ZQ",
+   "handle": "@FortniteMoneyRollClips",
+   "name": "Fortnite Money Roll Clips",
+   "lane": "gaming-fortnite",
+   "account": "your-email@example.com",
+   "campaigns": [],
+   "warmup_cap_per_day": 3,
+   "notes": "Created 2026-10-26 via YouTube Studio (browser, Bishal decision 2026-10-26 14:47). Dedicated Fortnite channel; upload token auth pending via browser consent. | NO LIVE ROUTE since 2026-10-29 16:25: Fortnite Money Roll rotated out (budget 8.4% < 10% trigger, signed-in verified). Replacement scout dispatched to Researcher; channel idle until a Fortnite-lane campaign passes gates."
+  },
+  "kaninesets": {
+   "campaigns": [
+    "kanine"
+   ],
+   "channel_id": "UCxnKikIGcKvHq7x2UZbA9Jg",
+   "handle": "@KanineSets",
+   "lane": "music-dj",
+   "name": "Kanine Sets",
+   "warmup_cap_per_day": 3,
+   "note": "CREATED 2026-11-02 11:50-12:07 IST via YouTube Studio Brand Account under Jade Henry (your-email@example.com); Whop Content Rewards Settings > Connected accounts lists @kaninesets Connected (18 total). @KanineClips was unavailable, @KanineSets chosen (no other creator name, not a placeholder). Old-video disposition: none - brand-new, 0 videos, 0 subscribers, 0 views. BLOCKERS before first upload: (1) icon OWED - official Kanine avatar not retrievable via browser, channel shows default K icon, no placeholder used; (2) yt_upload.py OAuth MISSING - UC id in neither CHANNELS map nor yt-oauth.json, upload would exit 'no OAuth for channel'; fresh grant likely needs Bishal consent click; (3) Warm-Up spec-v2 pending; (4) fresh signed-in Kanine budget re-verify owed before first production (map still holds $562.35 signed-in 2026-11-01 11:42, governed). Status: WARMING, NOT live production yet."
+  }
+ },
+ "conflicts_to_resolve": [
+  "boxabl-official: LIVE (AGENTS.md standing rule + $63,758 budget at Oct 21) vs 'DROPPED 2026-10-22' label in dashboard/campaigns-meta.json \u2014 verify on the campaign page, then fix the wrong source.",
+  "RESOLVED 2026-10-25 (niche-clarity routing): jacob-nachinson, please-like-me, its-personal-podcast divergences \u2014 assigned now matches channel lists."
+ ],
+ "generated": "2026-10-27 11:20 IST",
+ "schema": "channel -> campaigns routing map. THE single source for 'which campaign goes on which channel'.",
+ "status_legend": "live = joined + accepting + producible now | thin = live but budget nearly gone | not-accepting = brand reviewing / submit disabled | gated = joined but a gate the channel cannot yet clear blocks production | dead = budget exhausted / paused / removed, DO NOT PRODUCE | yt-no = no YouTube payout, do not produce for YT | verify = sources conflict, check before producing",
+ "unassigned_or_no_yt": [
+  {
+   "campaign": "Astra Podcast",
+   "notes": "TikTok ONLY \u2014 no YouTube channel. Join only.",
+   "rate": "$2/1K",
+   "status": "yt-no"
+  },
+  {
+   "campaign": "Mini Capsule",
+   "notes": "Joined 2026-10-19; 30% Tier-1 audience gate. No channel assigned until gate clears.",
+   "status": "gated"
+  },
+  {
+   "campaign": "Sloyd AI (Roblox App Clipping)",
+   "id": "8c7141df-8b86-4a1a-a006-ea0bee528d7c",
+   "notes": "Joined; HOLD until analytics show Tier-1 share. Must join Discord. No channel assigned.",
+   "rate": "$0.85/1K YT",
+   "status": "gated"
+  },
+  {
+   "campaign": "XSHOT Clipping",
+   "id": "fa1aad0a-8e75-4f4e-9acc-e67d1a6d79b9",
+   "notes": "Joined; HOLD \u2014 30% Tier-1 (US/CA/UK) gate. No channel assigned.",
+   "rate": "$0.60/1K YT",
+   "status": "gated"
+  },
+  {
+   "campaign": "FreezerTarps",
+   "notes": "Joined but DISQUALIFIED (DraftKings gambling + 75% US 25+ gate). DO NOT PRODUCE on any channel.",
+   "status": "dead"
+  },
+  {
+   "campaign": "Jerith Podcast",
+   "notes": "LEFT \u2014 DACH geo gate.",
+   "status": "dead"
+  },
+  {
+   "campaign": "Chris Heyn Show",
+   "id": "19859ab5",
+   "notes": "Application-based; cross-platform posts required. No channel assigned pending application.",
+   "rate": "$1.50/1K",
+   "status": "verify"
+  },
+  {
+   "campaign": "Vest Markets",
+   "id": "exp_ySr0ZefuWYL1Xc",
+   "notes": "JOINED 2026-10-23 (Bishal approved; browser-verified Joined badge + Submit clip button). Run by Clingman Clips (Niko Lamberson) inside Whop; page https://whop.com/clingman-clips/exp_ySr0ZefuWYL1Xc/app/. NO YouTube payout tier on the live page (requirements doc mentions YT Shorts, live page wins): TikTok $3/1K (min $4.50, max $200), Instagram $3/1K (min $4.50, max $200), X $4/1K (min $6, max $250). Budget $2,500 total (TT $625 / IG $625 / X $1,250), $0 spent at join, accepting clips. Production route for us = IG Reels (TikTok banned in IN). HARD rules: affiliate link https://next.vestmarkets.com/r/prg (exact URL) in the POSTING ACCOUNT'S BIO plus post description or pinned comment; disclosure (#ad / partnership tool) in every caption; video must show Vest Markets website/images at least once; original content only; posts stay live 30+ days or payout clawback; NO reposting same content across accounts; target 50%+ Tier 1 audience; min 0.01% engagement. IG account assignment pending Bishal's call 2026-10-23. No contentrewards UUID (exp_ ID only) - budget checker cannot cover it yet.",
+   "rate": "$3/1K IG+TT, $4/1K X",
+   "status": "yt-no"
+  }
+ ],
+ "update_rule": "Update THIS file the moment a campaign is joined, dies, gets gated, stops accepting, or is re-routed. Then regenerate the MD + per-channel campaigns.json with dashboard/render_map.py. campaigns.md stays the deep rulebook (rates, rules, footage links); this map is the routing table and wins on any routing conflict. LANE RULE (Bishal's order, 2026-10-25): a campaign routes ONLY to channels whose lane matches its topic. A campaign that fits no lane stays unassigned until Bishal picks a channel or a new channel is created \u2014 never bend a channel's lane to fit a campaign. Joining a campaign is NOT routing it."
+}

@@ -1,0 +1,12 @@
+.whop-session-cookies.txt
+
+# credentials & state — never commit
+yt-oauth.json
+yt-at.json
+pkce.json
+.env
+*.log
+__pycache__/
+.venv*/
+submissions-ledger.json
+production-queue.json
